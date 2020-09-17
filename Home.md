@@ -2,7 +2,9 @@
 
 This is a HA custom component.
 
-Download [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_rf** (note: RF) and add something much like the following to your **configuration.yaml**:
+Download [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_rf** (note: RF to match `evohome_rf`, below).
+
+Add something much like the following to your **configuration.yaml**:
 ```yaml
 evohome_rf:
   scan_interval: 60
@@ -16,3 +18,8 @@ evohome_rf:
     - 12:207082
     - 12:227486
 ```
+
+The `controller` is optional, but is recommended - you can get the controller ID from the evohome UI.
+
+The `ignore_list` is optional, but will help if your system picks up devices belonging to your neighbors.
+
