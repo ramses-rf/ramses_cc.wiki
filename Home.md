@@ -2,7 +2,7 @@
 
 This is a HA custom component.
 
-Download [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_rf** (note: RF to match `evohome_rf`, below).
+Download the [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_rf** (note: RF to match `evohome_rf`, below).
 
 Add something much like the following to your **configuration.yaml**:
 ```yaml
