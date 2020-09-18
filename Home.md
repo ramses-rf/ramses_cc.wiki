@@ -8,7 +8,7 @@ cd custom_components
 git clone github.com/zxdavb/evohome_cc evohome_cc
 ```
 
-Add something much like the following to your **configuration.yaml**:
+Add something much like the following to your **configuration.yaml** (_use your own controller id, not mine_):
 ```yaml
 evohome_cc:
   scan_interval: 60
