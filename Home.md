@@ -5,7 +5,7 @@ This is a HA custom component.
 Download the [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_cc**:
 ```bash
 cd custom_components
-git clone github.com/zxdavb/evohome_cc
+git clone github.com/zxdavb/evohome_cc evohome_cc
 ```
 
 Add something much like the following to your **configuration.yaml**:
