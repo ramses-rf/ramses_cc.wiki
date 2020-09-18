@@ -38,3 +38,5 @@ logger:
     evohome_rf: warning
 ```
 Then you can try: `cat home-assistant.log | grep evohome`
+
+It may be worth searching for: `evohome`, `Found`, `Schema`, `Config`, and `Status`.
