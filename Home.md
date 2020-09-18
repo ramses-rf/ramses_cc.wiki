@@ -37,3 +37,4 @@ logger:
     custom_components.evohome_cc: debug
     evohome_rf: warning
 ```
+Then you can try: `cat home-assistant.log | grep evohome`
