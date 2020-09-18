@@ -2,11 +2,15 @@
 
 This is a HA custom component.
 
-Download the [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_rf** (note: RF to match `evohome_rf`, below).
+Download the [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_cc**:
+```bash
+cd custom_components
+git clone github.com/zxdavb/evohome_cc
+```
 
 Add something much like the following to your **configuration.yaml**:
 ```yaml
-evohome_rf:
+evohome_cc:
   scan_interval: 60
   serial_port: /dev/ttyUSB0
   packet_log: packet.log
@@ -19,7 +23,7 @@ evohome_rf:
     - 12:227486
 ```
 
-The `controller` is optional, but is recommended - you can get the controller ID from the evohome UI.
+The `controller` is optional, but is recommended - you need to get _your own_ controller ID from the evohome controller's UI.
 
 The `ignore_list` is optional, but will help if your system picks up devices belonging to your neighbors.
 
