@@ -1,4 +1,4 @@
-# Install & Configuration
+## Install & Configuration
 
 This is a HA custom component.
 
@@ -27,3 +27,13 @@ The `controller` is optional, but is recommended - you need to get _your own_ co
 
 The `ignore_list` is optional, but will help if your system picks up devices belonging to your neighbors.
 
+## Troubleshooting
+
+Consider adding something like the following to you **configuration.yaml**:
+```yaml
+logger:
+  default: info  # otherwise too much logging
+  logs:
+    custom_components.evohome_cc: debug
+    evohome_rf: warning
+```
