@@ -29,7 +29,12 @@ The `controller` is optional, but is recommended - you need to get _your own_ co
 The `ignore_list` is optional, but will help if your system picks up devices belonging to your neighbors.
 
 ## Troubleshooting
+Note that log files will be required, if you are requesting help.
 
+### Unavailable State
+Some evohome devices - particularly battery-powered devices like TRVs - will not send packets frequently. Thus, the state of some HA entities will not be known until the corresponding packet is next sent. Some of these are cast only once per 24 hours (and if you miss it...).
+
+### Logging
 Consider adding something like the following to you **configuration.yaml**:
 ```yaml
 logger:
