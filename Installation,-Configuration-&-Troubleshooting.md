@@ -3,7 +3,7 @@ This is a HA custom component that works with some Honeywell RF-based systems su
 
 Forum: https://community.home-assistant.io/t/honeywell-evohome-via-rf-hgi80-hgs80/151584
 
-The simplest way to know if it will work with your (868 MHz-based) system is to identify the box connected to your heat source equivalent to one of:
+The simplest way to know if it will work with your (868 MHz-based) system is to identify the box connected to your heat source equivalent to one of (there will be other systems that also work):
  - R8810A: OpenTherm Bridge
  - BDR91A: Wireless Relay
  - HC60NG: Wireless Relay (older hardware version)
