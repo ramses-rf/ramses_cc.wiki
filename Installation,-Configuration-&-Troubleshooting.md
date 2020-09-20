@@ -1,7 +1,7 @@
 ## Overview
 This is a HA custom component. It eavesdrops RAMSES-II packets, and will work with Honeywell-based systems such as evohome, Sundial, and others.
 
-It requires a serial-to-RF devices, either a Honeywell HGI80, or a nanoCUL running [evofw3](https://github.com/ghoti57/evofw3).
+It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expsense), or a nanoCUL (eBay, ~EUR25) running [evofw3](https://github.com/ghoti57/evofw3).
 
 ### Installation
 
