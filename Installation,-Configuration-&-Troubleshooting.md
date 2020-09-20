@@ -27,7 +27,10 @@ evohome_cc:
     - 12:227486
 ```
 
-The `controller` is optional, but is recommended - you need to get _your own_ controller ID from the evohome controller's UI.
+The `controller` is optional, but is recommended - you need to get _your own_ controller ID from the evohome controller's UI:
+ - from the main screen off your controller, press `SETTINGS`, then
+ - hold down `DEVICE SETTINGS` for 10 seconds 
+ - look for the `Device ID`, which will start `01:`
 
 The `ignore_list` is optional, but will help if your system picks up devices belonging to your neighbors.
 
