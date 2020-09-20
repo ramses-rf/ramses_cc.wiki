@@ -10,6 +10,8 @@ The simplest way to know if it will work with your (868 MHz-based) system is to 
 
 It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expensive), or a nanoCUL (eBay, ~EUR25) running [evofw3](https://github.com/ghoti57/evofw3).
 
+It uses the [evohome_rf](https://github.com/zxdavb/evohome_rf) client library to decode the RAMSES-II packets used by these devices.
+
 ## Installation & Configuration
 
 Download the [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_cc**:
