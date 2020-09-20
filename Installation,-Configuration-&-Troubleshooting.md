@@ -49,10 +49,11 @@ logger:
     custom_components.evohome_cc: debug
     evohome_rf: warning
 ```
-Then you can try: `cat home-assistant.log | grep evohome`
+Then you can try: `cat home-assistant.log | grep evohome`.  It may be worth searching for: `evohome_cc`, `evohome_rf`, `Found`, `Schema`, `Params`, and `Status`. 
 
-It may be worth searching for: `evohome`, `Found`, `Schema`, `Params`, and `Status`. For example:
+In particular:
 ```text
+> cat home-assistant.log | grep Schema
 2020-09-18 21:50:58 WARNING (MainThread) [custom_components.evohome_cc] Schema = {'controller': '01:145038', 'system': {'heating_control': '13:035462', 'orphans': []}, 'stored_hotwater': {'hotwater_sensor': '07:045960', 'hotwater_valve': '13:081807', 'heating_valve': '13:106039'}, 'ufh_controllers': {}, 'zones': {'01': {'heating_type': 'radiator_valve', 'sensor': '04:189082', 'devices': ['04:189078', '04:056053', '04:189082']}, '02': {'heating_type': 'radiator_valve', 'sensor': '04:056057', 'devices': ['04:056057']}, '03': {'heating_type': 'electric_heat', 'sensor': '03:183434', 'devices': ['03:183434']}, '04': {'heating_type': 'zone_valve', 'sensor': '12:010740', 'devices': ['12:010740']}, '05': {'heating_type': 'underfloor_heating', 'sensor': '34:092243', 'devices': ['34:092243']}, '06': {'heating_type': 'mixing_valve', 'sensor': None, 'devices': []}, '07': {'heating_type': 'mixing_valve', 'sensor': None, 'devices': []}, '08': {'heating_type': 'underfloor_heating', 'sensor': None, 'devices': []}, '09': {'heating_type': 'electric_heat', 'sensor': None, 'devices': []}, '0B': {'heating_type': 'zone_valve', 'sensor': None, 'devices': []}}, 'device_info': {'01:145038': {'description': 'Evo Color', 'firmware': '2020-08-11', 'manufactured': '2013-08-01', 'unknown': '000002FF0163FFFFFFFF'}}}
 ```
 ... which will give you:
