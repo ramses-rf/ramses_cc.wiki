@@ -1,10 +1,14 @@
 ## Overview
-This is a HA custom component. It eavesdrops RAMSES-II packets, and will work with Honeywell-based systems such as evohome, Sundial, and others.  The simplest way to know if it will work with your system is to identify the box connected to your heat source as one of:
+This is a HA custom component. 
+
+It eavesdrops RAMSES-II packets, and will work with Honeywell-based systems using RF at 868 MHz such as evohome, Sundial, and many others.  
+
+The simplest way to know if it will work with your system is to identify the box connected to your heat source as one of:
  - R8810A: OpenTherm Bridge
  - BDR91A: Wireless Relay
  - HC60NG: Wireless Relay (older hardware version)
 
-It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expsense), or a nanoCUL (eBay, ~EUR25) running [evofw3](https://github.com/ghoti57/evofw3).
+It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expensive), or a nanoCUL (eBay, ~EUR25) running [evofw3](https://github.com/ghoti57/evofw3).
 
 ## Installation & Configuration
 
