@@ -6,7 +6,7 @@ This is a HA custom component. It eavesdrops RAMSES-II packets, and will work wi
 
 It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expsense), or a nanoCUL (eBay, ~EUR25) running [evofw3](https://github.com/ghoti57/evofw3).
 
-### Installation
+## Installation & Configuration
 
 Download the [evohome_cc](github.com/zxdavb/evohome_cc) repo (note: CC) to **custom_components\evohome_cc**:
 ```bash
