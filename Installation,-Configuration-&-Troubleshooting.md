@@ -1,5 +1,5 @@
 ## Overview
-This is a HA custom component that works with some Honeywell RF-based systems such as evohome, Sundial, and many others.  
+This is a HA custom component that works with some Honeywell RF-based systems such as evohome, Sundial, Hometronic, and many others.  
 
 Forum: https://community.home-assistant.io/t/honeywell-evohome-via-rf-hgi80-hgs80/151584
 
