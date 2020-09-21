@@ -1,7 +1,7 @@
 ## Overview
 This is a HA custom component that works with some Honeywell RF-based systems such as evohome, Sundial, Hometronic, and many others.  
 
-Forum: https://community.home-assistant.io/t/honeywell-evohome-via-rf-hgi80-hgs80/151584
+The forum for help/feedback is: https://community.home-assistant.io/t/honeywell-evohome-via-rf-hgi80-hgs80/151584
 
 The simplest way to know if it will work with your (868 MHz-based) system is to identify the box connected to your heat source equivalent to one of (there will be other systems that also work):
  - R8810A: OpenTherm Bridge
@@ -48,6 +48,3 @@ The `controller` is optional, but is recommended - you need to get _your own_ co
  - look for the `Device ID`, which will start `01:`
 
 The `ignore_list` is optional, but will help if your system picks up devices belonging to your neighbors.
-
-Restart HA, and provide feedback via the HA forum:
-https://community.home-assistant.io/t/honeywell-evohome-via-rf-hgi80-hgs80/151584
