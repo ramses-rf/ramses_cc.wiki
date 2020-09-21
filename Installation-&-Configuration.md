@@ -48,3 +48,6 @@ The `controller` is optional, but is recommended - you need to get _your own_ co
  - look for the `Device ID`, which will start `01:`
 
 The `ignore_list` is optional, but will help if your system picks up devices belonging to your neighbors.
+
+Restart HA, and provide feedback via the HA forum:
+https://community.home-assistant.io/t/honeywell-evohome-via-rf-hgi80-hgs80/151584
