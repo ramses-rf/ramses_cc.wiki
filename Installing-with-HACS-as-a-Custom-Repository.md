@@ -1,0 +1,1 @@
+see also: https://hacs.xyz/docs/faq/custom_repositories
