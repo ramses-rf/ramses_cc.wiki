@@ -31,6 +31,16 @@ evohome_cc:
 ```
 note: for HASSIO users the packet_log must have a different path somewhere in your /config directory.
 
+You are not sure of the serial port your device is using, run the below:
+
+`ls /dev/serial/by-id/`
+
+Something similar to the below will be returned, the Nano CUL is easily identifiable:
+
+`usb-0658_0200-if00  usb-RFXCOM_RFXtrx433_A1XHB1PC-if00-port0  usb-SHK_NANO_CUL_868-if00-port0`
+
+So the serial_port becomes /dev/serial/by-id/usb-SHK_NANO_CUL_868-if00-port0
+
 The `controller` is optional, but is recommended - you need to get _your own_ controller ID from the evohome controller's UI:
  - from the main screen off your controller, press `SETTINGS`, then
  - hold down `DEVICE SETTINGS` for 10 seconds 
