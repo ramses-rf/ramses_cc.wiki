@@ -1,5 +1,3 @@
-see also: https://hacs.xyz/docs/faq/custom_repositories
-
 If you’re running HACS:
 
 - Go to Community 
@@ -14,3 +12,5 @@ https://github.com/zxdavb/evohome_cc
 - Add the appropriate lines to your configuration.yml as per the 'Example Configuration:
 
 https://github.com/zxdavb/evohome_cc/wiki/3.-Installation-&-Configuration 2’
+
+Additional information on HACS custom respositories: https://hacs.xyz/docs/faq/custom_repositories
