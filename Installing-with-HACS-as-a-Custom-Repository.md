@@ -1,6 +1,6 @@
 see also: https://hacs.xyz/docs/faq/custom_repositories
 
-If you’re running HAC:
+If you’re running HACS:
 
 - Go to Community 
 - Integrations
@@ -10,7 +10,7 @@ If you’re running HAC:
 
 https://github.com/zxdavb/evohome_cc
 
-- Install ‘Honeywell RF (RAMSES II protocol)’ in HAC
+- Install ‘Honeywell RF (RAMSES II protocol)’ in HACS
 - Add the appropriate lines to your configuration.yml as per the 'Example Configuration:
 
 https://github.com/zxdavb/evohome_cc/wiki/3.-Installation-&-Configuration 2’
