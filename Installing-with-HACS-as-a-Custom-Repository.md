@@ -1,5 +1,7 @@
-If you’re running HACS:
+If you’re not running HACS, install it by following the guide: (https://hacs.xyz/docs/installation/prerequisites)
 
+
+Once you are running HACS:
 - Go to Community 
 - Integrations
 - 3 dots
