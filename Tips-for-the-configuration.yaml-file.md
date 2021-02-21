@@ -61,6 +61,8 @@ If you supply a `white_list`, it needs to be enabled via `enforce_allowlist` bef
 
 > **WARNING**: things may appear to be working OK with an incomplete `allow_list`, but this will not be the case.
 
+You can obtain a list of device IDs by running **evohome_rf** without any filtering, and upon reviewing the resultant schema. Please resolve this list against the devices you have around your house as a check.
+
 ### Max Zones
 It can be the case that a bit is flipped in a payload and a `zone_idx` is created that will cause a 'phantom' zone to appear in the system. This is a payload error, and so the entire packet is also suspect & should be rejected.
 
