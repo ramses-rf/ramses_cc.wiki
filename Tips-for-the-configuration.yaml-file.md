@@ -42,13 +42,13 @@ evohome_cc:
 ### Schema
 ...
 
-### Max Zones
-...
-
 ### Allow List
 
-
-
-Where required, use a more complete schema (instructions for this will follow).
-
 The next version of **evohome_cc** will include **allow_list:** (white list) functionality, and this will be recommended too (RF is relatively unreliable, and spurious IDs are often seen, which cause issues).
+
+### Max Zones
+It can be the case that a bit is flipped in a payload and a `zone_idx` is created that will cause a 'phantom' zone to appear in the system. This is a payload error, and so the entire packet is also suspect & should be rejected.
+
+This parameter should be set to one more that your highest `zone_idx`.
+
+> WARNING: you may have only 3 zones, but they could be (say) 0, 1, and 5. In this case, `max_zones` should be set to 6, not 3. 
