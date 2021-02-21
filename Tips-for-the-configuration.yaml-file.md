@@ -17,18 +17,35 @@ What has happened is that the address of the source in the first packet is corru
 Similar issues also occur at the payload level where corrupted, but ostensibly valid, payload can play havoc.
 
 ### Mitigating the Problem
-There are several things you can do to help **evohome_rf** improve your experience with RAMSES-II, by increasing the number of packets it can detect as invalid.
+There are several things you can do to help **evohome_rf** improve your experience with RAMSES-II, by increasing the number of packets it can detect as invalid.   This is done through using:
+ - a `schema`
+ - the `max_zones` parameter
+ - an `allow_list` 
 
-Use a **schema** to specify your controller ID:
 ```text
 evohome_cc:
   serial_port: /dev/ttyUSB1
-  scan_interval: 10
   config:
-    packet_log: /folder/packet.log
+    enforce_allowlist: True
+    max_zones: 16
   schema:
     controller: 01:145038
+  allow_list:
+    - 01:145038
+    - 04:056053
+    - 04:056057
+   ...
 ```
+
+### Schema
+...
+
+### Max Zones
+...
+
+### Allow List
+
+
 
 Where required, use a more complete schema (instructions for this will follow).
 
