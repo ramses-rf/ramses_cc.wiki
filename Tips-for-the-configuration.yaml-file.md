@@ -46,7 +46,7 @@ Unfortunately, if your neighbour also has Evohome, then **evohome_rf** may pick 
 
 Explicitly specifying a controller ID will solve both these problems.
 
-There are two ways to obtain the controller ID, either via the controller UI, or by allowing evohome to run, and seeing it in the schema JSON.
+There are two ways to obtain the controller ID, either via the controller UI, or by allowing **evohome_rf** to run, and seeing it in the resultant schema JSON.
 
 ### Allow List
 
