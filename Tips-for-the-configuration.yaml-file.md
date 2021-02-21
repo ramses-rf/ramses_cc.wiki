@@ -1,4 +1,4 @@
-### The Problem
+## The Problem
 Evohome (and the other Honeywell-RF products supported here) use the RAMSES-II protocol. Unfortunately, RAMSES-II is based upon RF, a relatively error-prone medium and has almost no facility for detecting/rejecting invalid packets.
 
 Here is an example of such a packet, which is obviously invalid (it has 3 device addresses):
@@ -18,7 +18,7 @@ The problem is that the packets *could* be valid/correct - there is not way to k
 
 Similar issues also occur at the payload level where corrupted, but ostensibly valid, payloads can play havoc with **evohome_rf**'s internal state.
 
-### Mitigating the Problem
+## Mitigating the Problem
 There are several things you can do to help **evohome_rf** improve your experience with RAMSES-II, by increasing the number of packets it can detect as invalid.   This is done through using:
  - a `schema`
  - the `max_zones` parameter
