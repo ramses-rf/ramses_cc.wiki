@@ -59,6 +59,10 @@ If you supply a block list, it will be used.
 
 If you supply a white list, it needs to be enabled, `enforce_allowlist`, before it will be used.
 
+> **WARNING**: the system may appear to be working OK with an incomplete `allow_list`, but this will not be the case.
+
+_Every device_ on your system needs to be in the `allow_list`.
+
 ### Max Zones
 It can be the case that a bit is flipped in a payload and a `zone_idx` is created that will cause a 'phantom' zone to appear in the system. This is a payload error, and so the entire packet is also suspect & should be rejected.
 
