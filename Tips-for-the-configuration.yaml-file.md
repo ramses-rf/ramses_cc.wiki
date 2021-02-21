@@ -55,13 +55,11 @@ In short:
  - if using a `white_list`, **evohome_rf** will ignore packets _\*not\*_ containing one of those addresses, otherwise
  - if using a `block_list`, **evohome_rf** will ignore packets containing one of those addresses (even if it is being sent to/from your controller)
 
-If you supply a `block_list`, it will be used without further configuration.
+If you supply a `block_list`, it will be used without further configuration. The `block_list` should not contain any of your system's device IDs.
 
-If you supply a `white_list`, it needs to be enabled via `enforce_allowlist` before it will be used, and any block list will then be ignored.
+If you supply a `white_list`, it needs to be enabled via `enforce_allowlist` before it will be used, and any block list will then be ignored. If you're using an allow list, then _every device_ in your system should have its device ID in the `allow_list`.
 
 > **WARNING**: the system may appear to be working OK with an incomplete `allow_list`, but this will not be the case.
-
-_Every device_ on your system needs to be in the `allow_list`.
 
 ### Max Zones
 It can be the case that a bit is flipped in a payload and a `zone_idx` is created that will cause a 'phantom' zone to appear in the system. This is a payload error, and so the entire packet is also suspect & should be rejected.
