@@ -16,7 +16,7 @@ What has happened is that the address of the source in the first packet is corru
 
 The problem is that the packets *could* be valid/correct - there is not way to know with 100% confidence.
 
-Similar issues also occur at the payload level where corrupted, but ostensibly valid, payload can play havoc.
+Similar issues also occur at the payload level where corrupted, but ostensibly valid, payloads can play havoc with **evohome_rf**'s internal state.
 
 ### Mitigating the Problem
 There are several things you can do to help **evohome_rf** improve your experience with RAMSES-II, by increasing the number of packets it can detect as invalid.   This is done through using:
