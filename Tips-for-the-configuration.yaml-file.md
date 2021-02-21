@@ -55,7 +55,7 @@ In short:
  - if using a `white_list`, **evohome_rf** will ignore packets _\*not\*_ containing one of those addresses, otherwise
  - if using a `block_list`, **evohome_rf** will ignore packets containing one of those addresses (even if it is being sent to/from your controller)
 
-If you supply a `block_list`, it will be used.
+If you supply a `block_list`, it will be used without further configuration.
 
 If you supply a `white_list`, it needs to be enabled via `enforce_allowlist` before it will be used, and any block list will then be ignored.
 
