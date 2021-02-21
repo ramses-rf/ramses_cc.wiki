@@ -40,7 +40,13 @@ evohome_cc:
 ```
 
 ### Schema
-...
+By default, **evohome_rf** will just listen until it picks up a controller, and that can take as much as 3-4 minutes (if everything else is going well).
+
+Unfortunately, if your neighbour also has Evohome, then **evohome_rf** may pick up their system instead of yours.
+
+Explicitly specifying a controller ID will solve both these problems.
+
+There are two ways to obtain the controller ID, either via the controller UI, or by allowing evohome to run, and seeing it in the schema JSON.
 
 ### Allow List
 
