@@ -51,4 +51,6 @@ It can be the case that a bit is flipped in a payload and a `zone_idx` is create
 
 This parameter should be set to one more that your highest `zone_idx`.
 
-> WARNING: you may have only 3 zones, but they could be (say) 0, 1, and 5. In this case, `max_zones` should be set to 6, not 3. 
+> **WARNING**: you may have only 3 zones, but they could be (say) 0, 1, and 5. In this case, `max_zones` should be set to 6, not 3. 
+
+Later, this parameter may be changed to `max_zone_idx`.
