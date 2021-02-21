@@ -52,8 +52,8 @@ There are two ways to obtain the controller ID, either via the controller UI, or
 
 In short:
  - evohome_rf will never block a packet to/from the gateway device (a **HGI80**, or a dongle running **evofw3**), otherwise
- - if using a `white_list`, **evohome_rf **will reject packets _\*not\*_ containing one of those addresses, otherwise
- - if using a `block_list`, **evohome_rf **will reject any packet containing one of those addresses
+ - if using a `white_list`, **evohome_rf** will ignore packets _\*not\*_ containing one of those addresses, otherwise
+ - if using a `block_list`, **evohome_rf** will ignore packets containing one of those addresses (even if it is being sent to/from your controller)
 
 If you supply a block list, it will be used.
 
