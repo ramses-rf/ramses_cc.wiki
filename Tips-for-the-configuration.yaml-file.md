@@ -50,7 +50,10 @@ There are two ways to obtain the controller ID, either via the controller UI, or
 
 ### Allow List
 
-This version of **evohome_cc** includes **allow_list:** (white list) functionality, and this will be recommended too (RF is relatively unreliable, and spurious IDs are often seen, which cause issues).
+In short:
+ - evohome_rf will never block a packet to/from the gateway device (a **HGI80**, or a dongle running **evofw3**)
+ - if using a `white_list`, **evohome_rf **will reject packets _\*not\*_ containing one of the addresses, otherwise
+ - if using a `block_list`, **evohome_rf **will reject any packet containing 
 
 ### Max Zones
 It can be the case that a bit is flipped in a payload and a `zone_idx` is created that will cause a 'phantom' zone to appear in the system. This is a payload error, and so the entire packet is also suspect & should be rejected.
