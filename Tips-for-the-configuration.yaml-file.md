@@ -12,7 +12,7 @@ Here is an example of a similar packet, which is not obviously invalid (although
 2021-02-21T09:27:48.417123 056 RQ --- 01:000730 13:237335 --:------ 0008 002 00
 2021-02-21T09:27:48.425589 056 RP --- 13:237335 01:000730 --:------ 0008 002 000E
 ```
-What has happened is that the address of the source in the first packet is corrupt, and the corresponding response will cause a `CorruptStateError` (in this case, a relay has appeared to have 'moved' to another controller).
+What has happened is that the address of the source in the first packet is corrupt (it should have been `18:000730`), and the corresponding response will cause a `CorruptStateError` (in this case, a relay has appeared to have 'moved' to another controller).
 
 The problem is that the packets *could* be valid/correct - there is not way to know with 100% confidence.
 
