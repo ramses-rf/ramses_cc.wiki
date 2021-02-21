@@ -44,7 +44,7 @@ evohome_cc:
 
 ### Allow List
 
-The next version of **evohome_cc** will include **allow_list:** (white list) functionality, and this will be recommended too (RF is relatively unreliable, and spurious IDs are often seen, which cause issues).
+This version of **evohome_cc** includes **allow_list:** (white list) functionality, and this will be recommended too (RF is relatively unreliable, and spurious IDs are often seen, which cause issues).
 
 ### Max Zones
 It can be the case that a bit is flipped in a payload and a `zone_idx` is created that will cause a 'phantom' zone to appear in the system. This is a payload error, and so the entire packet is also suspect & should be rejected.
