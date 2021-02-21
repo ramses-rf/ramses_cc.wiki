@@ -14,6 +14,8 @@ Here is an example of a similar packet, which is not obviously invalid (although
 ```
 What has happened is that the address of the source in the first packet is corrupt, and the response could cause a `CorruptStateError` (in the case, a relay has appeared to have 'moved' to another controller).
 
+The problem is that the packets *could* be valid/correct - there is not way to know with 100% confidence.
+
 Similar issues also occur at the payload level where corrupted, but ostensibly valid, payload can play havoc.
 
 ### Mitigating the Problem
