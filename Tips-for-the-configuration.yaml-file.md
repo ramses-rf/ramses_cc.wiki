@@ -18,7 +18,7 @@ The problem is that the packets *could* be valid/correct - there is not way to k
 
 Similar issues also occur at the payload level where corrupted, but ostensibly valid, payloads can play havoc with **evohome_rf**'s internal state.
 
-## Mitigating the Problem
+### Mitigating the Problem
 There are several things you can do to help **evohome_rf** improve your experience with RAMSES-II, by increasing the number of packets it can detect as invalid.   This is done through using:
  - a `schema`
  - the `max_zones` parameter
@@ -39,7 +39,7 @@ evohome_cc:
    ...
 ```
 
-### Schema
+## Schema
 By default, **evohome_rf** will just listen until it picks up a controller, and that can take as much as 3-4 minutes (if everything else is going well).
 
 Unfortunately, if your neighbour also has Evohome, then **evohome_rf** may pick up their system instead of yours.
@@ -48,7 +48,9 @@ Explicitly specifying a controller ID will solve both these problems.
 
 There are two ways to obtain the controller ID, either via the controller UI, or by allowing **evohome_rf** to run, and seeing it in the resultant schema JSON.
 
-### Allow List
+It is _strongly_ recommended to use the feature.
+
+## Allow List
 
 In short:
  - **evohome_rf** will never block a packet to/from the gateway device (a **HGI80**, or a dongle running **evofw3**)
@@ -63,7 +65,9 @@ If you supply a `white_list`, it needs to be enabled via `enforce_allowlist` bef
 
 You can obtain a list of device IDs by running **evohome_rf** without any filtering, and upon reviewing the resultant schema. Please resolve this list against the devices you have around your house as a check.
 
-### Max Zones
+It is _strongly_ recommended to use the feature.
+
+## Max Zones
 It can be the case that a bit is flipped in a payload and a `zone_idx` is created that will cause a 'phantom' zone to appear in the system. This is a payload error, and so the entire packet is also suspect & should be rejected.
 
 This parameter should be set to one more that your highest `zone_idx`.
