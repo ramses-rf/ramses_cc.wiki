@@ -1,5 +1,7 @@
 These are useful, but you need to construct them manually.
 
+> `climate.controller` is the name of the CH/DHW (or HVAC) controller.
+
 ```yaml
 sensor:
   - platform: template
