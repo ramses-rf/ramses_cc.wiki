@@ -7,22 +7,22 @@ sensor:
   - platform: template
     sensors:
       f9_heat_demand:
-        friendly_name: "F9 Heat Demand"
+        friendly_name: "DHW Heating Demand"
         unit_of_measurement: "%"
         value_template: "{{ state_attr('climate.controller', 'heat_demands').F9 }}"
 
       fa_heat_demand:
-        friendly_name: "FA Heat Demand"
+        friendly_name: "DHW Hotwater Demand"
         unit_of_measurement: "%"
         value_template: "{{ state_attr('climate.controller', 'heat_demands').FA }}"
 
       fc_heat_demand:
-        friendly_name: "FC Heat Demand"
+        friendly_name: "Boiler Demand"
         unit_of_measurement: "%"
         value_template: "{{ state_attr('climate.controller', 'heat_demands').FC }}"
 
       fc_relay_demand:
-        friendly_name: "FC Relay Demand"
+        friendly_name: "Boiler Relay"
         unit_of_measurement: "%"
         value_template: "{{ state_attr('climate.controller', 'relay_demands').FC }}"
 ```
