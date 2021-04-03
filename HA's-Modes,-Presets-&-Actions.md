@@ -1,6 +1,6 @@
 (the following ignores cooling for now) 
 
-HA Climate entities can be in one of three **`MODE`** (nouns): 
+HA Climate entities have a  **`MODE`** that can be in one of three (nouns): 
  - `Off`: will never act to raise the current temp to a setpoint: `Idle` or / `Heating` is not applicable
  - `Heat`: when required, will move from `Idle` to `Heating` to raise the temp to the setpoint
  - `Auto`: same as `Heat`, but the setpoint cannot be changed by the user (without first changing to `Heat`)
