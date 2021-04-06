@@ -1,7 +1,5 @@
 ### Why can't I see the Controller's temperature sensor
-[quote="iMiMx, post:1104, topic:151584"]
-I use the controller sensor for the ... zone. So being able to see [the] value [of the controller sensor] would be useful ... ?
-[/quote]
+Q: I use the controller as the sensor for the zone. So being able to see [the] value [of the controller sensor] would be useful?
 
 TL;DR: **it is simply not possible to see the value of the controller's temperature sensor**
 
