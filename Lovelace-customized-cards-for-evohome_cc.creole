@@ -9,15 +9,15 @@ Lovelace Evohome
 
 The same slider and toggle are used for **all** thermostats
 
-`input_number:`
-  `min: 15.0`
-  `max: 720.0`
-  `name: evohome_duration_slider`
-  `icon: "mdi:timer`
-  `step: 15.0`
-  `unit_of_measurement: minutes`
-  `mode: slider`
-  `#id: evohome_duration_slider (I think using configuration.yaml it cannot be set, only using helper)`
+{{{`input_number:`}}}
+{{{  `min: 15.0`}}}
+{{{  `max: 720.0`}}}
+{{{  `name: evohome_duration_slider`}}}
+{{{  `icon: "mdi:timer`}}}
+{{{  `step: 15.0`}}}
+{{{  `unit_of_measurement: minutes`}}}
+{{{  `mode: slider`}}}
+{{{  `#id: evohome_duration_slider (I think using configuration.yaml it cannot be set, only using helper)`}}}
 
 `input_text:`
   `name: evohome_preset_mode`
