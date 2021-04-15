@@ -81,7 +81,7 @@ There are 4 locations to change xxxxx with the id of the thermostat
   - type: 'custom:simple-thermostat'
     entity: climate.**xxxxx**
     header:
-      name: Entrance thermostat
+      name: xxxxxxx
     sensors:
       - entity: binary_sensor.04_003517_battery
     service:
