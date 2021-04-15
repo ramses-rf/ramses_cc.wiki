@@ -54,12 +54,12 @@ It is _strongly_ recommended to use the feature.
 
 In short:
  - **evohome_rf** will never block a packet to/from the gateway device (a **HGI80**, or a dongle running **evofw3**)
- - if using a `white_list`, **evohome_rf** will ignore packets _\*not\*_ containing one of those addresses, otherwise
+ - if using a `allow_list`, **evohome_rf** will ignore packets _\*not\*_ containing one of those addresses, otherwise
  - if using a `block_list`, **evohome_rf** will ignore packets containing one of those addresses (even if it is being sent to/from your controller)
 
 If you supply a `block_list`, it will be used without further configuration. The `block_list` should not contain any of your system's device IDs.
 
-If you supply a `white_list`, it needs to be enabled via `enforce_allowlist` before it will be used, and any block list will then be ignored. If you're using an allow list, then _every device_ in your system should have its device ID in the `allow_list`.
+If you supply a `allow_list`, it needs to be enabled via `enforce_allowlist` before it will be used, and any block list will then be ignored. If you're using an allow list, then _every device_ in your system should have its device ID in the `allow_list`.
 
 > **WARNING**: things may appear to be working OK with an incomplete `allow_list`, but this will not be the case.
 
