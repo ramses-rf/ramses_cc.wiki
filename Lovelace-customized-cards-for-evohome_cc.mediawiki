@@ -75,6 +75,7 @@ This step is necessary, because the data_value duration can only be set in the t
 There are 4 locations to change xxxxx with the id of the thermostat
 
 **Be careful to change the entity_ids of input_number (slider), input_text and both scripts according to your setting**
+You can also change the entity_id in order to show the battery level of the thermostat (in this script it is called binary_sensor.04_yyyyy_battery)
 
  type: vertical-stack
  cards:
@@ -83,7 +84,7 @@ There are 4 locations to change xxxxx with the id of the thermostat
     header:
       name: xxxxxxx
     sensors:
-      - entity: binary_sensor.04_003517_battery
+      - entity: binary_sensor.04_yyyyy_battery
     service:
       domain: script
       service: evohome_simple_thermostat
