@@ -21,3 +21,14 @@ This is why the temperature Sensor entities have names like
 - **`34:123456 (temperature)`** instead of **`Kitchen (temperature)`**
 
 BTW, there are other devices that have temperature sensors that have nothing to do with zones, such as the DHW sensor.
+
+### One or more devices show as the wrong type (i.e. radiator valve, underfloor heating)
+Q: I see that one or more of my devices in Home Assistant doesn't match with my setup (probably a zone setup changed in your controller), how to fix this?
+
+A new schema has to be build by Evohome CC. To initiate this you need to add 'restore_state: false' to your configuration and restart Home Assistant. After the restart your entities should match with your heating setup. You can remove the line so that the state will be restored in the future (or set the value to true).
+
+Example configuration:
+```
+evohome_cc:
+  (...)
+  restore_state: false
