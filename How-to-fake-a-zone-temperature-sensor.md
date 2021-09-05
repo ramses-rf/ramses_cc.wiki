@@ -13,7 +13,7 @@ schema:
 ...
   zones:
     '01':
-      _name: Rad Zone
+      _name: Bedroom
       sensor: '03:123456'
 ```
 
