@@ -5,7 +5,7 @@ First, you use the **`evohome_cc.fake_device`** service call to either:
  - enabled faking for an existing Honeywell device, that you should then turn off (to avoid any confusion) - don't do this if it is a TRV, instead bind a new emulated device as above
 
 Before the next step - review the system schema to confirm that you know which device is the sensor for your zone. For example:
-```
+```yaml
 schema:
   controller: '01:054173'
   system:
