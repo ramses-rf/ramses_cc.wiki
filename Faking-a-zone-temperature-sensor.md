@@ -1,10 +1,23 @@
-You can get HA to send a faked current (measured) temperature to the evohome controller. 
+You can get HA to send a faked current (measured) temperature to the evohome controller. This can be the case for any temperature sensor, but is useful only when that sensor is configured as the zone's sensor (check your schema).
 
 First, you use the **`evohome_cc.fake_device`** service call to either:
- - create a (new, emulated) fake device *and* bind it to the controller. Let's assume you name it: **`03:123456`**, or
+ - create a (new, emulated) fake device *and* bind it to the controller. Let's assume you name it: **`03:123456`** (I recommend 03:xxxxxx, but use any of 03: 12:, 22: or 34:), or
  - enabled faking for an existing Honeywell device, that you should then turn off (to avoid any confusion) - don't do this if it is a TRV, instead bind a new emulated device as above
 
-Second, yYou will need to put that device in your **configuration.yaml**, so that **evohome_cc** can remember it is faked:
+Before the next step - review the system schema to confirm that you know which device is the sensor for your zone. For example:
+```
+schema:
+  controller: '01:054173'
+  system:
+    heating_control: '13:049798'
+...
+  zones:
+    '01':
+      _name: Rad Zone
+      sensor: '03:123456'
+```
+
+Second, you will need to put that device in your **configuration.yaml**, so that **evohome_cc** can remember it is faked:
 ```yaml
 evohome_cc:
   known_list:
