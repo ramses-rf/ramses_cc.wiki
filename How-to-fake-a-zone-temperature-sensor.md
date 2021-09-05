@@ -24,7 +24,7 @@ evohome_cc:
     - 03:123456: {faked: true}
 ```
 
-Beware if you have device id filters enabled.
+If you are adding a new device, beware if you have device id filters enabled, you may have to add the above (and restat HA) *before* the first step, above.
 
 Finally, you then use the **`evohome_cc.put_zone_temp`** service call to push that zone's current temperature to the controller.
 
