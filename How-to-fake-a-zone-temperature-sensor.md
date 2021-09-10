@@ -1,4 +1,4 @@
-You can get HA to send a faked current (measured) temperature to the evohome controller. This can be the case for any temperature sensor, but is useful only when that sensor is configured as the zone's sensor (check your schema).
+You can get HA to send a faked current (measured) temperature to the evohome controller. This can be the case for any temperature sensor, but is useful only when that sensor is configured as a zone's sensor (check your schema).
 
 First, you use the **`evohome_cc.fake_device`** service call to either:
  - create a (new, emulated) fake device *and* bind it to the controller. Let's assume you name it: **`03:123456`** (I recommend 03:xxxxxx, but use any of 03: 12:, 22: or 34:), or
