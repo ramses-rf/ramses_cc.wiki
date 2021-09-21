@@ -26,6 +26,7 @@ sensor:
 ```
 
 This is include here for your reference:
+```yaml
 sensor:
   - platform: template
     sensors:
