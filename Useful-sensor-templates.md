@@ -25,8 +25,6 @@ sensor:
         unit_of_measurement: "%"
         value_template: >-
           {{ state_attr('climate.controller', 'relay_demands').FC * 100 }}
-        attribute_templates:
-          device_id: "{{ state_attr('climate.controller', 'schema').system.heating_control }}"
 ```
 
 This is include here for your reference:
