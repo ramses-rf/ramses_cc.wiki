@@ -1,6 +1,8 @@
 These are useful, but you need to construct them manually.
 
-> `climate.controller` is the default name of the CH/DHW (or HVAC) controller.
+> Note that `climate.controller` is the default name of the CH/DHW (or HVAC) controller.
+
+Your system may have any combination of theses, including all three, or none (for systems with an OTB, and no stored HW).
 
 ```yaml
 sensor:
