@@ -1,28 +1,49 @@
 These are useful, but you need to construct them manually.
 
-> `climate.controller` is the name of the CH/DHW (or HVAC) controller.
+> `climate.controller` is the default name of the CH/DHW (or HVAC) controller.
 
 ```yaml
 sensor:
   - platform: template
     sensors:
-      f9_heat_demand:
-        friendly_name: "DHW Heating Demand"
+      f9_relay_demand:
+        friendly_name: "01:000000_F9 (relay_demand)"
         unit_of_measurement: "%"
-        value_template: "{{ state_attr('climate.controller', 'heat_demands').F9 }}"
+        value_template: >-
+          {{ state_attr('climate.controller', 'relay_demands').F9 * 100 }}
 
-      fa_heat_demand:
-        friendly_name: "DHW Hotwater Demand"
+      fa_relay_demand:
+        friendly_name: "01:000000_FA (relay_demand)"
         unit_of_measurement: "%"
-        value_template: "{{ state_attr('climate.controller', 'heat_demands').FA }}"
-
-      fc_heat_demand:
-        friendly_name: "Boiler Demand"
-        unit_of_measurement: "%"
-        value_template: "{{ state_attr('climate.controller', 'heat_demands').FC }}"
+        value_template: >-
+          {{ state_attr('climate.controller', 'relay_demands').FA * 100 }}
 
       fc_relay_demand:
-        friendly_name: "Boiler Relay"
+        friendly_name: "01:000000_FC (relay_demand)"
         unit_of_measurement: "%"
-        value_template: "{{ state_attr('climate.controller', 'relay_demands').FC }}"
+        value_template: >-
+          {{ state_attr('climate.controller', 'relay_demands').FC * 100 }}
+```
+
+This is include here for your reference:
+sensor:
+  - platform: template
+    sensors:
+      system_mode:
+        friendly_name: "System Mode"
+        value_template: >-
+          {{ state_attr('climate.controller', 'system_mode') }}
+        attribute_templates:
+          system_mode: "{{ state_attr('climate.controller', 'system_mode').system_mode }}"
+          until: "{{ state_attr('climate.controller', 'system_mode').until }}"
+
+      fc_heat_demand:
+        friendly_name: "01:000000_FC (heat_demand)"
+        unit_of_measurement: "%"
+        value_template: >-
+          {% if state_attr('climate.controller', 'heat_demands') != None %}
+            {% if state_attr('climate.controller', 'heat_demands').get('FC') != None %}
+              {{ state_attr('climate.controller', 'heat_demands').FC * 100 }}
+            {%- endif %}
+          {%- endif %}
 ```
