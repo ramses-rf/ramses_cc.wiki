@@ -13,8 +13,6 @@ sensor:
         unit_of_measurement: "%"
         value_template: >-
           {{ state_attr('climate.controller', 'relay_demands').F9 * 100 }}
-        attribute_templates:
-          device_id: "{{ state_attr('climate.controller', 'schema').system.heating_control }}"
 
       fa_relay_demand:
         friendly_name: "hotwater_valve (relay_demand)"
@@ -27,6 +25,8 @@ sensor:
         unit_of_measurement: "%"
         value_template: >-
           {{ state_attr('climate.controller', 'relay_demands').FC * 100 }}
+        attribute_templates:
+          device_id: "{{ state_attr('climate.controller', 'schema').system.heating_control }}"
 ```
 
 This is include here for your reference:
