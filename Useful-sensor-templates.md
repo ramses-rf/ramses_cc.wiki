@@ -7,19 +7,19 @@ sensor:
   - platform: template
     sensors:
       f9_relay_demand:
-        friendly_name: "01:000000_F9 (relay_demand)"
+        friendly_name: "heating_valve (relay_demand)"
         unit_of_measurement: "%"
         value_template: >-
           {{ state_attr('climate.controller', 'relay_demands').F9 * 100 }}
 
       fa_relay_demand:
-        friendly_name: "01:000000_FA (relay_demand)"
+        friendly_name: "hotwater_valve (relay_demand)"
         unit_of_measurement: "%"
         value_template: >-
           {{ state_attr('climate.controller', 'relay_demands').FA * 100 }}
 
       fc_relay_demand:
-        friendly_name: "01:000000_FC (relay_demand)"
+        friendly_name: "heating_control (relay_demand)"
         unit_of_measurement: "%"
         value_template: >-
           {{ state_attr('climate.controller', 'relay_demands').FC * 100 }}
