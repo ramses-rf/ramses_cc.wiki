@@ -37,3 +37,27 @@ This may be helpful to appreciate that however you configure **evohome_cc**, it 
 The **`faked`** hint just allows **evohome_cc** to be able to send temp packets when you make the **`put_zone_temp`** service call.  That is, **evohome_cc** knows which device is each zone's sensor, and you merely need to tell it which of those sensors should have faking enabled.
 
 There is nothing stopping you from enabling faking on a real sensor, but you'd better turn off the physical device, else confusion will ensue when the controller is hearing from a sensor that keeps changing its mind as the the current temperature!
+
+### Automation
+
+```yaml
+- id: kitchen_temp_faking
+  mode: single
+  trigger:
+    - platform: state
+      entity_id: sensor.other_temperature
+  action:
+    - service: evohome_cc.put_zone_temp
+      data:
+        entity_id: climate.kitchen
+        temperature: '{{ states("sensor.other_temperature") | float }}'
+    - delay: 00:00:01
+    - service: homeassistant.update_entity
+      data: {}
+      target:
+        entity_id: sensor.03_123001_temperature
+    - service: homeassistant.update_entity
+      data: {}
+      target:
+        entity_id: climate.kitchen
+```
