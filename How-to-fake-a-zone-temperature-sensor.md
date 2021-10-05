@@ -41,7 +41,11 @@ There is nothing stopping you from enabling faking on a real sensor, but you'd b
 ### Automation
 
 ```yaml
-- id: kitchen_temp_faking
+- id: kitchen_faking
+  alias: Kitchen Faking
+  description: >-
+    When a temperature sensor updates, pass the temperature to evohome as if it was
+    from a zone sensor. Then update the downstream entities.
   mode: single
   trigger:
     - platform: state
@@ -60,4 +64,18 @@ There is nothing stopping you from enabling faking on a real sensor, but you'd b
       data: {}
       target:
         entity_id: climate.kitchen
+```
+
+Without the `update_entity` service calls, HA will not update the zone sensor (`03_123001` in this example), nor the zone (`climate.kitchen`).
+
+> NOTE: the above updates may well be moved into **evohome_cc** in future.
+
+
+This has been suggested in the past, but is maybe a bad idea, and so is not currently recommended:
+```
+  trigger:
+    - platform: state
+      entity_id: sensor.other_temperature
+    - platform: time_pattern
+      minutes: 0
 ```
