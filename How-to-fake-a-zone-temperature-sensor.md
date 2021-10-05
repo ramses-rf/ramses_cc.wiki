@@ -77,5 +77,7 @@ This has been suggested in the past, but is maybe a bad idea, and so is not curr
     - platform: state
       entity_id: sensor.other_temperature
     - platform: time_pattern
-      minutes: 0
+      minutes: /15
 ```
+
+The above sends a faked temperature update every 15 minutes, regardless. The issue is that this value may not be the real temperature (e.g. the temperature sensor has a flat battery, and that was hours ago). Evohome is better off not having a temperature for a zone, rather than having the wrong temperature.
