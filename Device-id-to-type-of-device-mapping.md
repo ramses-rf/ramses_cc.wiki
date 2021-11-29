@@ -1,5 +1,7 @@
 Every device id consists of two part two number before the colon (:) and six or more numbers and underscores after the colon sign. The two numbers at the front depict the type of the device.
 
+> Note: Many HVAC devices do not respect this rule. For example, a ventilation fan with a device id starting with **`18:`**.
+
 The following list depicts the known device types:
 ```
 00: Some HR80 radiator controllers
