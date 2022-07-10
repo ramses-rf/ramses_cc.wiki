@@ -1,1 +1,1 @@
-Welcome to the evohome_cc wiki!
+Welcome to the ramses_cc wiki!
