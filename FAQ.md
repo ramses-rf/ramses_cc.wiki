@@ -9,9 +9,9 @@ Or maybe you started with the wrong premise:
 
 I am sorry, I have failed to explain this before...
 
-The [u]zone[/u] temperatures are all easily determined via *discovery*:  **evohome_rf** just has to *ask* the temperature control system (TCS) for them.
+The [u]zone[/u] temperatures are all easily determined via *discovery*:  **ramses_rf** just has to *ask* the temperature control system (TCS) for them.
 
-In addition, many evohome [u]devices[/u] have a temperature sensor - **evohome_rf** will pick these up by *eavesdropping* the announcements sent between those devices and the TCS (most of these devices are battery-powered and will not respond to any request for data)
+In addition, many evohome [u]devices[/u] have a temperature sensor - **ramses_rf** will pick these up by *eavesdropping* the announcements sent between those devices and the TCS (most of these devices are battery-powered and will not respond to any request for data)
 
 There is one [u]device[/u] which has a temperature sensor, but it does not make any such announcement - the controller (which is why you cannot get this value - there is nothing to eavesdrop).
 
@@ -25,10 +25,10 @@ BTW, there are other devices that have temperature sensors that have nothing to 
 ### One or more devices show as the wrong type (i.e. radiator valve, underfloor heating)
 Q: I see that one or more of my devices in Home Assistant doesn't match with my setup (probably a zone setup changed in your controller), how to fix this?
 
-A new schema has to be build by Evohome CC. To initiate this you need to add 'restore_state: false' to your configuration and restart Home Assistant. After the restart your entities should match with your heating setup. You can remove the line so that the state will be restored in the future (or set the value to true).
+A new schema has to be build by ramses_cc. To initiate this you need to add 'restore_state: false' to your configuration and restart Home Assistant. After the restart your entities should match with your heating setup. You can remove the line so that the state will be restored in the future (or set the value to true).
 
 Example configuration:
 ```
-evohome_cc:
+ramses_cc:
   (...)
   restore_state: false
