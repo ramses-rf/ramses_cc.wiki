@@ -1,4 +1,4 @@
-Lovelace Evohome example
+Lovelace ramses_cc example
 
 1) You first need to install following lovelace modules. The easiest method is using HACS
 
@@ -13,20 +13,20 @@ The same slider and toggle are used for **all** thermostats
   input_number:
     min: 15.0
     max: 720.0
-    name: evohome_duration_slider
+    name: ramses_duration_slider
     icon: "mdi:timer
     step: 15.0
     unit_of_measurement: minutes
     mode: slider
-    #id: evohome_duration_slider (I think using configuration.yaml it cannot be set, only using helper)
+    #id: ramses_duration_slider (I think using configuration.yaml it cannot be set, only using helper)
 
   input_text:
-    name: evohome_preset_mode
+    name: ramses_preset_mode
     icon: mdi:radiator
     min: 0
     max: 20
     mode: text
-    #id: evohome_preset_mode (Again, I believe that entity_id can only be set using helper)
+    #id: ramses_preset_mode (Again, I believe that entity_id can only be set using helper)
 
 3) Create the first script for changing permanently the temperature
 This script is only executed if you selected permanent preset_mode. The temporary script is also called but will only be executed if the temporary preset_mode has been selected.
@@ -34,20 +34,20 @@ This step is necessary, because the data_value duration can only be set in the t
 
 **Be careful to change the entity_ids of input_text according to your setting**
 
- alias: Evohome simple thermostat
+ alias: Ramses simple thermostat
  sequence:
-  - service: script.evohome_simple_thermostat_temporary
+  - service: script.ramses_simple_thermostat_temporary
     data:
       entity_id: '{{entity_id}}'
       temperature: '{{temperature }}'
   - condition: template
-    value_template: '{{states(''input_text.evohome_preset_mode'') ==''permanent'' }}'
-  - service: evohome_cc.set_zone_mode
+    value_template: '{{states(''input_text.ramses_preset_mode'') ==''permanent'' }}'
+  - service: ramses_cc.set_zone_mode
     data:
       entity_id: '{{entity_id}}'
       setpoint: '{{temperature }}'
       mode: |-
-        {% if states('input_text.evohome_preset_mode') =='permanent'  %}
+        {% if states('input_text.ramses_preset_mode') =='permanent'  %}
           permanent_override
         {% else %}
           temporary_override
@@ -58,16 +58,16 @@ This step is necessary, because the data_value duration can only be set in the t
 4) Create the second script for the temporary preset_mode
 **Be careful to change the entity_ids of input_number (slider) and input_text according to your setting**
 
- alias: Evohome simple thermostat temporary
+ alias: Ramses simple thermostat temporary
  sequence:
   - condition: template
-    value_template: '{{states(''input_text.evohome_preset_mode'') ==''temporary'' }}'
-  - service: evohome_cc.set_zone_mode
+    value_template: '{{states(''input_text.ramses_preset_mode'') ==''temporary'' }}'
+  - service: ramses_cc.set_zone_mode
     data:
       entity_id: '{{entity_id}}'
       setpoint: '{{temperature }}'
       mode: temporary_override
-      duration: '{{states(''input_number.evohome_duration_slider'') | int}}'
+      duration: '{{states(''input_number.ramses_duration_slider'') | int}}'
  mode: single
 
 5) Create the lovelace cards for each thermostat
@@ -89,7 +89,7 @@ You can also change the entity_id in order to show the battery level and the hea
       - entity: sensor.04_yyyyy_heat_demand
     service:
       domain: script
-      service: evohome_simple_thermostat
+      service: ramses_simple_thermostat
     control:
       - hvac: false
       - preset: false
@@ -100,7 +100,7 @@ You can also change the entity_id in order to show the battery level and the hea
         color_type: card
         icon: 'mdi:cancel'
         name: Cancel override
-        entity: input_text.evohome_preset_mode
+        entity: input_text.ramses_preset_mode
         state:
           - operator: template
             value: >-
@@ -115,7 +115,7 @@ You can also change the entity_id in order to show the battery level and the hea
                 - color: white
         tap_action:
           action: call-service
-          service: evohome_cc.reset_zone_mode
+          service: ramses_cc.reset_zone_mode
           service_data:
             entity_id: climate.**xxxxx**
         styles:
@@ -131,7 +131,7 @@ You can also change the entity_id in order to show the battery level and the hea
         color_type: card
         icon: 'mdi:timer-off-outline'
         name: Permanently override
-        entity: input_text.evohome_preset_mode
+        entity: input_text.ramses_preset_mode
         state:
           - value: permanent
             color: '#03a9f4'
@@ -144,7 +144,7 @@ You can also change the entity_id in order to show the battery level and the hea
           action: call-service
           service: input_text.set_value
           service_data:
-            entity_id: input_text.evohome_preset_mode
+            entity_id: input_text.ramses_preset_mode
             value: permanent
         styles:
           card:
@@ -159,7 +159,7 @@ You can also change the entity_id in order to show the battery level and the hea
         color_type: card
         icon: 'mdi:timer-outline'
         name: Temporarily override
-        entity: input_text.evohome_preset_mode
+        entity: input_text.ramses_preset_mode
         state:
           - value: temporary
             color: '#03a9f4'
@@ -172,7 +172,7 @@ You can also change the entity_id in order to show the battery level and the hea
           action: call-service
           service: input_text.set_value
           service_data:
-            entity_id: input_text.evohome_preset_mode
+            entity_id: input_text.ramses_preset_mode
             value: temporary
         styles:
           card:
@@ -184,4 +184,4 @@ You can also change the entity_id in order to show the battery level and the hea
             - padding-bottom: 3px
   - type: 'custom:slider-entity-row'
     name: Duration
-    entity: input_number.evohome_duration_slider
+    entity: input_number.ramses_duration_slider
