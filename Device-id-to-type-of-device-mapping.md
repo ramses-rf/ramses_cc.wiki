@@ -19,10 +19,11 @@ The following list depicts the known device types:
 20: Fan devices
 22: Thermostat with setpoint schedule control (DTS92E)
 23: Programmer
+29: Fan (remote)
 30: Gateway (e.g. RFG100)
 32: Ventilation (Nuaire VMS-23HB33, VMN-23LMH23)
 34: Thermostat (T87RF)
-37: Fan
+37: Fan (Orcon remote with display)
 39: Switch?
 63: Broadcast message 
 ```
