@@ -1,8 +1,8 @@
-Ramses_cc supports fan systems from IthoDaalderop and Orcon. At the time of writing, this is a work in progress.
+**ramses_cc** supports HVAC systems (HRUs, CVE, and PIVs), such as from IthoDaalderop and Orcon. At the time of writing, this is a work in progress.
 
 ### configuration.yaml
 #### orphans_hvac
-Ophans can be added to your schema. By doing so, all entities will be created without having to wait for the moment a package from the device is received. 
+Orphans can be added to your schema. By doing so, all entities will be created without having to wait for that information to be eavesdropped  a packet from the device is received by the USB dongle). 
 ```yaml
 schema:
     orphans_hvac:
