@@ -20,7 +20,7 @@ To creation of a known list is not required but strongly recommended.
 
 2. For HVAC devices, it is required to specify the class of the device because, unlike Heat devices, you cannot infer the device class (type) from the device ID. 
 
-Note that these devices are not created unless they are either discovered, eavesdropped, or in the schema (config schema, or cached schema).
+> Note that known devices are not instantiated unless they are either discovered, eavesdropped, or in the schema (config schema, or cached schema).
 
 
 An example of a known list is shown here:
