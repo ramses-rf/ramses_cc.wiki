@@ -1,4 +1,6 @@
-**ramses_cc** supports HVAC systems (HRUs, CVEs, and PIVs), such as from Itho Daalderop and Orcon. At the time of writing, this is a work in progress.
+**ramses_cc** supports HVAC systems (HRUs, CVEs, and PIVs), such as from Itho Daalderop and Orcon. Support extends to their remotes, and their sensors.
+
+At the time of writing, this is a work in progress.
 
 ### configuration.yaml
 #### Orphans
