@@ -1,4 +1,4 @@
-**ramses_cc** supports HVAC systems (HRUs, CVE, and PIVs), such as from IthoDaalderop and Orcon. At the time of writing, this is a work in progress.
+**ramses_cc** supports HVAC systems (HRUs, CVEs, and PIVs), such as from Itho Daalderop and Orcon. At the time of writing, this is a work in progress.
 
 ### configuration.yaml
 #### orphans_hvac
