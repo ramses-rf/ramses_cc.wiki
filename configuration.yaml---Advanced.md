@@ -19,7 +19,7 @@ If your get:
 ```
 serial.serialutil.SerialException: [Errno 13] could not open port /dev/ttyUSB0: [Errno 13] Permission denied: '/dev/ttyUSB0'
 ```
-... then try: 
+... then try (and then log off / log on): 
 ```
 sudo adduser second_user dialout
 ```
