@@ -10,7 +10,7 @@ ramses_cc:
     restore_state: true
 ```
 
-It is strongly advised to have this set to true (true will become the default, eventually)
+It is strongly advised not to keep this disabled:
  - it will restore the system schema, which will save on discovery, and prevent exceeding the RF duty cycle; it will remove any reliance upon eavesdropping, which can be flakey
  - it will restore any sensor state data, which is especially useful for some sensors, especially those with batteries, who wont respond to an RQ, and/or which may send some state data only once a day
 
