@@ -1,4 +1,4 @@
-#### Advanced: Port configuration
+#### serial_port:
 If absolutely required, the serial port can be further configured as below.
 ```yaml
 ramses_cc:
