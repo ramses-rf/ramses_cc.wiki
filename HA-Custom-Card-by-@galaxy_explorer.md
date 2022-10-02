@@ -1,4 +1,4 @@
-Zone Card inspired by the Evohome controller
+# Zone Card inspired by the Evohome controller
 
 ![ha_zone_card](https://user-images.githubusercontent.com/1820167/193478525-fc99f03f-84c4-4bf0-8ecb-d8368ec7e435.jpg)
 
@@ -11,9 +11,11 @@ Prerequisites;
 * Button Card by @RomRider https://github.com/custom-cards/button-card
 
 
+***
+## Single Zone Example
+
+The below code block is for a one zone called "living_room". Simply create a new manual lovelace card and copy the code block and the update the climate entity for your zone in just two (2) places, that's it. For a more complete installation see then nine zone example beneith.
 ```
-
-
 type: custom:stack-in-card
 keep:
   background: 'true'
