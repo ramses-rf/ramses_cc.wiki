@@ -1,20 +1,22 @@
-# Zone Card inspired by the Evohome controller
+# Zone Card 
+
+Design inspired by the Evohome controller.
+
 
 ![ha_zone_card](https://user-images.githubusercontent.com/1820167/193478525-fc99f03f-84c4-4bf0-8ecb-d8368ec7e435.jpg)
 
-Example with 9 zones displayed
+Above example with nine zones displayed
 
 ***
 
-Prerequisites;
+## Prerequisites
 * HACS Community Store https://hacs.xyz/docs/setup/download
 * Button Card by @RomRider https://github.com/custom-cards/button-card
-
 
 ***
 ## Single Zone Example
 
-The below code block is for a one zone called "living_room". Simply create a new manual lovelace card and copy the code block and the update the climate entity for your zone in just two (2) places, that's it. For a more complete installation see then nine zone example beneith.
+The below code block is for a one zone called "living_room". Simply create a new manual lovelace card and copy the code block and then update the climate entity for your zone in just two (2) places, that's it. For a more complete installation see then nine zone example beneath.
 ```
 type: custom:stack-in-card
 keep:
@@ -86,6 +88,11 @@ cards:
 
 
 ```
+
+***
+## Multi Zone Example
+
+As above create a new manual lovelace card and copy the code block and then update the climate "living_room" entities with your own. It is easier just to save the manual card first and then re-edit using the GUI configuration, that way you can see the graphical updates as you update the entities. The number of zones can be increased or decreased as required.
 
 ```
 type: grid
