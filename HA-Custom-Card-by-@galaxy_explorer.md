@@ -10,3 +10,687 @@ Prerequisites;
 * HACS Community Store https://hacs.xyz/docs/setup/download
 * Button Card by @RomRider https://github.com/custom-cards/button-card
 
+
+```
+
+
+type: custom:stack-in-card
+keep:
+  background: 'true'
+cards:
+  - type: custom:button-card
+    entity: climate.living_room
+    name: |
+      [[[ return entity.attributes.friendly_name; ]]]
+    show_name: true
+    show_state: false
+    show_icon: false
+    show_label: true
+    label: |
+      [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+    tooltip: |
+      [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+    styles:
+      card:
+        - height: 100px
+      label:
+        - font-size: 28px
+      name:
+        - font-size: 16px
+        - padding: 0px 0px 10px 0px
+      tooltip:
+        - font-size: 12px
+  - type: custom:button-card
+    entity: climate.living_room
+    name: Setpoint
+    show_name: false
+    show_state: false
+    show_icon: true
+    show_label: true
+    color_type: card
+    layout: icon_label
+    size: 100%
+    icon: |
+      [[[
+        if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+        if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+        if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+        if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+        if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+        if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+        if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+        else return 'mdi:radiator';
+      ]]]
+    label: |
+      [[[ return entity.attributes.temperature + ' °C'; ]]]
+    tooltip: |
+      [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+    styles:
+      card:
+        - height: 36px
+        - font-size: 16px
+        - color: '#FAFAFA'
+        - background-color: |
+            [[[
+              if (entity.attributes.temperature < '5') return 'dimgray';
+              if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+              if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+              if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+              if (entity.attributes.temperature >= '21.5') return 'firebrick';
+              else return 'indigo';
+            ]]]
+      tooltip:
+        - font-size: 12px
+
+
+```
+
+```
+type: grid
+title: Evohome Zone Card
+cards:
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+  - type: custom:stack-in-card
+    keep:
+      background: 'true'
+    cards:
+      - type: custom:button-card
+        entity: climate.living_room
+        name: |
+          [[[ return entity.attributes.friendly_name; ]]]
+        show_name: true
+        show_state: false
+        show_icon: false
+        show_label: true
+        label: |
+          [[[ return entity.attributes.current_temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Preset Mode (' + entity.attributes.preset_mode + ') '; ]]]
+        styles:
+          card:
+            - height: 100px
+          label:
+            - font-size: 28px
+          name:
+            - font-size: 16px
+            - padding: 0px 0px 10px 0px
+          tooltip:
+            - font-size: 12px
+      - type: custom:button-card
+        entity: climate.living_room
+        name: Setpoint
+        show_name: false
+        show_state: false
+        show_icon: true
+        show_label: true
+        color_type: card
+        layout: icon_label
+        size: 100%
+        icon: |
+          [[[
+            if (entity.attributes.hvac_action == 'off') return 'mdi:power';
+            if (entity.attributes.mode.mode == 'temporary_override') return 'mdi:timer';
+            if (entity.attributes.mode.mode == 'permanent_override') return 'mdi:autorenew';
+            if (entity.attributes.preset_mode == 'eco') return 'mdi:home-analytics';
+            if (entity.attributes.preset_mode == 'home') return 'mdi:home-account';
+            if (entity.attributes.preset_mode == 'away') return 'mdi:plane-car';
+            if (entity.attributes.preset_mode == 'custom') return 'mdi:cog';
+            else return 'mdi:radiator';
+          ]]]
+        label: |
+          [[[ return entity.attributes.temperature + ' °C'; ]]]
+        tooltip: |
+          [[[ return 'Climate Mode (' + entity.attributes.mode.mode + ') '; ]]]
+        styles:
+          card:
+            - height: 36px
+            - font-size: 16px
+            - color: '#FAFAFA'
+            - background-color: |
+                [[[
+                  if (entity.attributes.temperature < '5') return 'dimgray';
+                  if (entity.attributes.temperature >= '5' && entity.attributes.temperature < '16') return 'steelblue';
+                  if (entity.attributes.temperature >= '16' && entity.attributes.temperature < '18.5') return 'seagreen';
+                  if (entity.attributes.temperature >= '18.5' && entity.attributes.temperature < '21.5') return 'darkorange';
+                  if (entity.attributes.temperature >= '21.5') return 'firebrick';
+                  else return 'indigo';
+                ]]]
+          tooltip:
+            - font-size: 12px
+
+```
