@@ -722,11 +722,12 @@ Zone schedule switchpoints shown in a grid
 ## Prerequisites
 * HACS Community Store https://hacs.xyz/docs/setup/download
 * Button Card by @RomRider https://github.com/custom-cards/button-card
+* Schedule attribute data has been retrieved using ramses_cc service
 
 ***
 ## Zone Schedule Example
 
-Create a new manual lovelace card and copy the code block and then update the climate entity on line 2 for your given zone, that's it.
+Create a new manual lovelace card and copy the code block and then update the climate entity on line 2 for your given zone. Repeat the process for each zone.
 
 ```
 type: custom:button-card
