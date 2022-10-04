@@ -5,7 +5,7 @@ Simple example which gives a way to iterate through schedule data for display in
 
 Add the following to config.yaml to pull the schedule for a room into the attributes of a sensor, remembering to update the climate entity to suite your installation:
 
-```
+```yaml
     - platform: template
       sensors:
         study_schedule:
@@ -30,9 +30,8 @@ Add the following to config.yaml to pull the schedule for a room into the attrib
 Configuration for the markdown card:
 
 
-```
+```yaml
     cards:
-
       - type: markdown
         content: >-
           ## Study
