@@ -1,4 +1,4 @@
-Simple example which gives a way to iterate through schedule data for display in markdown card.
+Simple example which gives a way to iterate through schedule data for display in markdown card. Don't forget you need to make a service call to ramses_cc.get_zone_schedule to populate the schedule initially or after a reboot.
 
 ![image](https://user-images.githubusercontent.com/1671197/193823210-8f8e0711-fc06-401b-a79d-182215260c0b.png)
 
