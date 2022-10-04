@@ -7,6 +7,7 @@ Card features include;
 * Tooltips with climate modes and preset data
 * Configurable number of zones
 * Clickable button to view climate entity
+* Dark and light theme support
 * Simple implementation
 
 ![ha_zone_card](https://user-images.githubusercontent.com/1820167/193478525-fc99f03f-84c4-4bf0-8ecb-d8368ec7e435.jpg)
