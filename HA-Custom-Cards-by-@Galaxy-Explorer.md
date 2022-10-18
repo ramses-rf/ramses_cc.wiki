@@ -23,7 +23,7 @@ Above example with nine zones displayed
 ***
 ## Single Zone Example
 
-The below code block is for a one zone called "living_room". Simply create a new manual lovelace card and copy the code block and then update the climate entity for your zone in just two (2) places, that's it. For a more complete installation see then nine zone example beneath.
+The below code block is for a one zone called "living_room". Simply create a new manual lovelace card and copy the code block and then update the climate entity for your zone in just two (2) places, that's it. For a more complete installation see the nine zone example beneath.
 ```
 type: custom:stack-in-card
 keep:
