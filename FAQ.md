@@ -9,11 +9,11 @@ Or maybe you started with the wrong premise:
 
 I am sorry, I have failed to explain this before...
 
-The [u]zone[/u] temperatures are all easily determined via *discovery*:  **ramses_rf** just has to *ask* the temperature control system (TCS) for them.
+The <u>zone</u> temperatures are all easily determined via *discovery*:  **ramses_rf** just has to *ask* the temperature control system (TCS) for them.
 
-In addition, many evohome [u]devices[/u] have a temperature sensor - **ramses_rf** will pick these up by *eavesdropping* the announcements sent between those devices and the TCS (most of these devices are battery-powered and will not respond to any request for data)
+In addition, many evohome <u>devices</u> have a temperature sensor - **ramses_rf** will pick these up by *eavesdropping* the announcements sent between those devices and the TCS (most of these devices are battery-powered and will not respond to any request for data)
 
-There is one [u]device[/u] which has a temperature sensor, but it does not make any such announcement - the controller (which is why you cannot get this value - there is nothing to eavesdrop).
+There is one <u>device</u> which has a temperature sensor, but it does not make any such announcement - the controller (which is why you cannot get this value - there is nothing to eavesdrop).
 
 Oh, and the TCS is also the controller.
 
