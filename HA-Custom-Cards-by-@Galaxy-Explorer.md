@@ -104,6 +104,8 @@ As above create a new manual lovelace card and copy the code block and then upda
 ```
 type: grid
 title: Evohome Zone Card
+square: false
+columns: 3
 cards:
   - type: custom:stack-in-card
     keep:
