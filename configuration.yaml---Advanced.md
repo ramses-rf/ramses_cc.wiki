@@ -3,7 +3,7 @@ If absolutely required, the serial port can be further configured as below.
 ```yaml
 ramses_cc:
   serial_port: 
-    port_name: /dev/ttyUSB
+    port_name: /dev/ttyUSB0
     baudrate: 115200
     timeout: 0
     dsrdtr: false
