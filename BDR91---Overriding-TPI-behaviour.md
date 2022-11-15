@@ -19,12 +19,14 @@ In the details below, the follow example devices are used:
 ```
 BDR91 CH Relay 13:197705 (370449)
 HDI80/SSM 18:136212 (4A1414)
+Generic HGI80/SSM 18:000730 (used for sending but will be replaced by the HGI80/SSM)
 ```
 ### The Process
 The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where xxxxxx represents the hex device identifier of the HDI80
+The HGI80 won't send out a message as another device. You have to use 18:000730 instead. The examples below will work both on the HGI80 and the SSM. 
 ```
-I --- 18:136212 --:------ 18:136212 1FC9 012 000008xxxxxx001FC9xxxxxx
-I --- 18:136212 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
+I --- 18:000730 --:------ 18:136212 1FC9 012 000008xxxxxx001FC9xxxxxx
+I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
 ```
 
 
@@ -33,16 +35,16 @@ I --- 18:136212 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
 1. Do not clear any BDR91 bindings
 2. Prepare the two strings that are required in a text editor you can cut and paste from.  For the example devices these would be
 ```
-I --- 18:136212 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414
-I --- 18:136212 13:197705 --:------ 1FC9 006 00FFFF4A1414
+I --- 18:000730 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414
+I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFF4A1414
 ```
 
 3. Shutdown HA.
 4. Connect your HDI80/SSM to a terminal emulator such as putty or the Arduino IDE, and confirm that you are seeing data packets
 5. Put BDR91 into binding mode (5 second press till red led flashes)
-6. Send the first of the two strings (`I --- 18:136212 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414`)
+6. Send the first of the two strings (`I --- 18:000730 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414`)
 7. Wait for the BDR91 to return a W response (`W --- 13:197705 18:136212 --:------ 1FC9 006 003EF0370449`)
-8. Send second string (`I --- 18:136212 13:197705 --:------ 1FC9 006 00FFFF4A1414`)
+8. Send second string (`I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFF4A1414`)
 9. BDR91 should now be bound to the HDI80/SSM as well as the Evohome controller - led should have stopped flashing.
 
 
@@ -65,10 +67,10 @@ This is a sample packet log showing the process.
 At this stage it is possible to test by sending either of these two strings:
 ```
 On:
-I --- 18:136212 --:------ 18:136212 0008 002 00C8
+I --- 18:000730 --:------ 18:136212 0008 002 00C8
 
 Off:
-I --- 18:136212 --:------ 18:136212 0008 002 0000
+I --- 18:000730 --:------ 18:136212 0008 002 0000
 ```
 It is worth noting that for some strange reason the green led does not always follow the relay state initially - it seems to take a few cycles for it to behave.
 
