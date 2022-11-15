@@ -22,8 +22,8 @@ HDI80/SSM 18:136212 (4A1414)
 Generic HGI80/SSM 18:000730 (used for sending but will be replaced by the HGI80/SSM)
 ```
 ### The Process
-The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where xxxxxx represents the hex device identifier of the HDI80.
-The HGI80 won't send out a message as another device. You have to use 18:000730 instead. The examples below will work both on the HGI80 and the SSM. 
+The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where xxxxxx represents the hex device identifier of the HDI80/SSM.
+Note : The HGI80 won't send out a message as another device. You have to use 18:000730 instead. The examples below will work both on the HGI80 and the SSM. 
 ```
 I --- 18:000730 --:------ 18:136212 1FC9 012 000008xxxxxx001FC9xxxxxx
 I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
