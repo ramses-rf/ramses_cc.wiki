@@ -1,15 +1,15 @@
-There are some circumstances where you may want to override the TPIsettings of a BDR91, such as when using one for UFH, or when you have a S-plan configuration with OpenTherm.
+There are some circumstances where you may want to override the TPI settings of a BDR91, such as when using one for UFH, or when you have a S-plan configuration with OpenTherm.
 
 This can be done by adding a second binding to the BDR91, the second binding being controlled by Home Assistant.  The result is that the relay will be activated whenever either Evohome or Home Assistant enable it - effectively an OR function.
  
 
-To achieve set this up you need to know the ids, and their hex equivalent, of the BDR91 and the HGI80/SSM.
+To achieve this you need to know the ids, and their hex equivalent, of the BDR91 and the HGI80/SSM.
 
 The hex equivalent can be found with excel.  With the id of the device in A1 (eg 18:136212), this formula in A2 will give you the hex equivalent (4A1414)
 
     =DEC2HEX(BITLSHIFT(LEFT(A1,2),18)+VALUE(RIGHT(A1,6)))
 
-Alternatively, use this python
+Alternatively, use this python:
 
     device_id = '18:136212' # i.e. 4A1414
     print (f"{(int(device_id[:2]) << 18) + int(device_id[-6:]):0>6X}")
@@ -31,7 +31,7 @@ I --- 18:136212 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
 
 
 1. Do not clear any BDR91 bindings
-2. Prepare two strings that are required in a text editor you can cut and paste from.  For the example devices these would be
+2. Prepare the two strings that are required in a text editor you can cut and paste from.  For the example devices these would be
 ```
 I --- 18:136212 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414
 I --- 18:136212 13:197705 --:------ 1FC9 006 00FFFF4A1414
@@ -43,7 +43,7 @@ I --- 18:136212 13:197705 --:------ 1FC9 006 00FFFF4A1414
 6. Send the first of the two strings (`I --- 18:136212 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414`)
 7. Wait for the BDR91 to return a W response (`W --- 13:197705 18:136212 --:------ 1FC9 006 003EF0370449`)
 8. Send second string (`I --- 18:136212 13:197705 --:------ 1FC9 006 00FFFF4A1414`)
-9. BDR91 should now be bound - led should have stopped flashing.
+9. BDR91 should now be bound to the HDI80/SSM as well as the Evohome controller - led should have stopped flashing.
 
 
 
