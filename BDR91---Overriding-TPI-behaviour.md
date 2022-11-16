@@ -67,16 +67,13 @@ This is a sample packet log showing the process.
 ```
 At this stage it is possible to test by sending either of these two strings:
 ```
-On:
-I --- 18:000730 --:------ 18:136212 0008 002 00C8
-
-Off:
-I --- 18:000730 --:------ 18:136212 0008 002 0000
+I --- 18:000730 --:------ 18:136212 0008 002 00C8  # turn on
+I --- 18:000730 --:------ 18:136212 0008 002 0000  # turn off
 ```
 It is worth noting that for some strange reason the green led does not always follow the relay state initially - it seems to take a few cycles for it to behave.
 
 ### Service call
-From within HA, use ramses_cc.send_packet to control the BDR91. For example, to enable the CH valve:
+From within HA, use `ramses_cc.send_packet` to control the BDR91. For example, to enable the CH valve:
 
 ```yaml
 - alias: Enable CH Valve
