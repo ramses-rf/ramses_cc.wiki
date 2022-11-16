@@ -18,11 +18,11 @@ Alternatively, use this python:
 In the details below, the follow example devices are used:
 ```
 BDR91 CH Relay 13:197705 (370449)
-HDI80/SSM 18:136212 (4A1414)
+HGI80/SSM 18:136212 (4A1414)
 Generic HGI80/SSM 18:000730 (used for sending but will be replaced by the HGI80/SSM)
 ```
 ### The Process
-The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where xxxxxx represents the hex device identifier of the HDI80/SSM.
+The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where xxxxxx represents the hex device identifier of the HGI80/SSM.
 Note : The HGI80 won't send out a message as another device. You have to use 18:000730 instead. The examples below will work both on the HGI80 and the SSM. 
 ```
 I --- 18:000730 --:------ 18:136212 1FC9 012 000008xxxxxx001FC9xxxxxx
@@ -40,12 +40,12 @@ I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFF4A1414
 ```
 
 3. Shutdown HA.
-4. Connect your HDI80/SSM to a terminal emulator such as putty or the Arduino IDE, and confirm that you are seeing data packets
+4. Connect your HGI80/SSM to a terminal emulator such as putty or the Arduino IDE, and confirm that you are seeing data packets
 5. Put BDR91 into binding mode (5 second press till red led flashes)
 6. Send the first of the two strings (`I --- 18:000730 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414`)
 7. Wait for the BDR91 to return a W response (`W --- 13:197705 18:136212 --:------ 1FC9 006 003EF0370449`)
 8. Send second string (`I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFF4A1414`)
-9. BDR91 should now be bound to the HDI80/SSM as well as the Evohome controller - led should have stopped flashing.
+9. BDR91 should now be bound to the HGI80/SSM as well as the Evohome controller - led should have stopped flashing.
 
 
 
@@ -97,7 +97,7 @@ From within HA, use ramses_cc.send_packet to control the BDR91. For example, to 
 ```
 
 ### Keep Alive
-One issue you may find is that the BDR91 thinks it has lost connection with the HDI80/SSM if you only activate it occasionally, in which case you should implement an automation that fires periodically:
+One issue you may find is that the BDR91 thinks it has lost connection with the HGI80/SSM if you only activate it occasionally, in which case you should implement an automation that fires periodically:
 
 ```
 - id: '1668023173387'
