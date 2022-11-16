@@ -10,9 +10,10 @@ The hex equivalent can be found with excel.  With the id of the device in A1 (eg
     =DEC2HEX(BITLSHIFT(LEFT(A1,2),18)+VALUE(RIGHT(A1,6)))
 
 Alternatively, use this python:
-
-    device_id = '18:136212' # i.e. 4A1414
-    print (f"{(int(device_id[:2]) << 18) + int(device_id[-6:]):0>6X}")
+```python
+device_id = '18:136212' # a.k.a. 4A1414
+print(f"{(int(device_id[:2]) << 18) + int(device_id[-6:]):0>6X}")
+```
 
 
 In the details below, the follow example devices are used:
