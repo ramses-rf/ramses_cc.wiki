@@ -78,9 +78,8 @@ It is worth noting that for some strange reason the green led does not always fo
 ### Service call
 From within HA, use ramses_cc.send_packet to control the BDR91. For example, to enable the CH valve:
 
-```
-- id: '1667568986912'
-  alias: Enable CH Valve
+```yaml
+- alias: Enable CH Valve
   description: ''
   trigger:
   - platform: numeric_state
@@ -101,9 +100,8 @@ From within HA, use ramses_cc.send_packet to control the BDR91. For example, to 
 ### Keep Alive
 One issue you may find is that the BDR91 thinks it has lost connection with the HGI80/SSM if you only activate it occasionally, in which case you should implement an automation that fires periodically:
 
-```
-- id: '1668023173387'
-  alias: CH Watchdog
+```yaml
+- alias: CH Watchdog
   description: ''
   trigger:
   - platform: time_pattern
