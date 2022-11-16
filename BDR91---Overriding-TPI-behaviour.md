@@ -16,12 +16,11 @@ print(f"{(int(device_id[:2]) << 18) + int(device_id[-6:]):0>6X}")
 ```
 
 
-In the details below, the follow example devices are used:
-```
-BDR91 CH Relay 13:197705 (370449)
-HGI80/SSM 18:136212 (4A1414)
-Generic HGI80 (or evofw3) `18:000730` (used for sending but will be replaced by the HGI80/SSM)
-```
+In the details below, the follow example device ids are used:
+* BDR91 CH Relay `13:197705` (`370449`)
+* The actual HGI80/SSM id, `18:136212` (`4A1414`)
+* The sentinel HGI80 id, `18:000730` (used for sending but will be replaced by the HGI80/SSM)
+
 ### The Process
 The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where `xxxxxx` represents the hex device identifier of the HGI80/SSM.
 Note : The HGI80 won't send out a message as another device. You have to use `18:000730` instead. The examples below will work both on the HGI80 and the SSM. 
@@ -29,9 +28,6 @@ Note : The HGI80 won't send out a message as another device. You have to use `18
 I --- 18:000730 --:------ 18:136212 1FC9 012 000008xxxxxx001FC9xxxxxx
 I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
 ```
-
-
-
 
 1. Do not clear any BDR91 bindings
 2. Prepare the two strings that are required in a text editor you can cut and paste from.  For the example devices these would be
