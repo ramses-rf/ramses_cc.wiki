@@ -92,7 +92,7 @@ From within HA, use `ramses_cc.send_packet` to control the BDR91. For example, t
       payload: '00C8'
   mode: single
 ```
-**Note for the service calls you must use the HGI80/SSM internal id (18:000730) for the destination. It will not work if you use any other id.**
+**Note for the service calls you must use the HGI80/SSM internal id (`18:000730`) for the destination. It will not work if you use any other id.**
 
 ### Keep Alive
 One issue you may find is that the BDR91 thinks it has lost connection with the HGI80/SSM if you only activate it occasionally, in which case you should implement an automation that fires periodically:
