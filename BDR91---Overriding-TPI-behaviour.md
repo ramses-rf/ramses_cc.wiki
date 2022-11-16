@@ -17,8 +17,8 @@ print(f"{(int(device_id[:2]) << 18) + int(device_id[-6:]):0>6X}")
 
 
 In the details below, the follow example device ids are used:
-* BDR91 CH Relay `13:197705` (`370449`)
-* The actual HGI80/SSM id, `18:136212` (`4A1414`)
+* The BDR91 Relay used for appliance control, e.g. `13:197705` (`370449`), a.k.a. boiler relay
+* The actual HGI80/SSM, e.g. `18:136212` (`4A1414`)
 * The sentinel HGI80 id, `18:000730` (used for sending but will be replaced by the HGI80/SSM)
 
 ### The Process
