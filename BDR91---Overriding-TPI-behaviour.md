@@ -5,7 +5,7 @@ This can be done by adding a second binding to the BDR91, the second binding bei
 
 To achieve this you need to know the ids, and their hex equivalent, of the BDR91 and the HGI80/SSM.
 
-The hex equivalent can be found with excel.  With the id of the device in A1 (eg 18:136212), this formula in A2 will give you the hex equivalent (4A1414)
+The hex equivalent can be found with excel.  With the id of the device in A1 (e.g. `18:136212`), this formula in A2 will give you the hex equivalent (`4A1414`):
 
     =DEC2HEX(BITLSHIFT(LEFT(A1,2),18)+VALUE(RIGHT(A1,6)))
 
@@ -20,11 +20,11 @@ In the details below, the follow example devices are used:
 ```
 BDR91 CH Relay 13:197705 (370449)
 HGI80/SSM 18:136212 (4A1414)
-Generic HGI80/SSM 18:000730 (used for sending but will be replaced by the HGI80/SSM)
+Generic HGI80 (or evofw3) `18:000730` (used for sending but will be replaced by the HGI80/SSM)
 ```
 ### The Process
-The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where xxxxxx represents the hex device identifier of the HGI80/SSM.
-Note : The HGI80 won't send out a message as another device. You have to use 18:000730 instead. The examples below will work both on the HGI80 and the SSM. 
+The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where `xxxxxx` represents the hex device identifier of the HGI80/SSM.
+Note : The HGI80 won't send out a message as another device. You have to use `18:000730` instead. The examples below will work both on the HGI80 and the SSM. 
 ```
 I --- 18:000730 --:------ 18:136212 1FC9 012 000008xxxxxx001FC9xxxxxx
 I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
