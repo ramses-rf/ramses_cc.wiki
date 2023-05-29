@@ -27,9 +27,9 @@ To check that the HA API is running a curl GET command can used with the endpoin
 
 The user token is super long so your can use the \ character to break up your command. For example:
 
-`$ curl -X GET \
-   -H "Authorization: Bearer TOKEN" \
-   http://192.168.1.11:8123/api/states`
+`$ curl -X GET \`
+`   -H "Authorization: Bearer TOKEN" \`
+`   http://192.168.1.11:8123/api/states``
 
 # Read a Specific HA Item
 To get a specific HA item you’ll need to know its entity id. This can found by looking at the “Configuration” -> “Entities” page:
