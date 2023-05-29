@@ -21,8 +21,9 @@ URL – the Home Assistant URL and the end point (option to view or set)
 
 To check that the HA API is running a curl GET command can used with the endpoint of /api/
 
-`$ curl -X GET -H "Authorization: Bearer TOKEN"   http://192.168.1.11:8123/api/
-{"message": "API running."}`
+`$ curl -X GET -H "Authorization: Bearer TOKEN"   http://192.168.1.11:8123/api/`
+
+`{"message": "API running."}`
 
 The user token is super long so your can use the \ character to break up your command. For example:
 
