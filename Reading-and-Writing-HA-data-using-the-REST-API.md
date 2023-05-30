@@ -14,10 +14,10 @@ Getting started with curl isn’t required and you got straight to programming i
 
 The REST API is essentially an HTTP URL with some headers and parameters passed to it. For a full definition see the [HA API document](https://developers.home-assistant.io/docs/api/rest/). The key items in REST API are:
 
-Request type – GET or POST (note: there are other types)
-Authorization – this is where the user token is passed
-Data – is used for setting and defining tags
-URL – the Home Assistant URL and the end point (option to view or set)
+* Request type – GET or POST (note: there are other types)
+* Authorization – this is where the user token is passed
+* Data – is used for setting and defining tags
+* URL – the Home Assistant URL and the end point (option to view or set)
 
 To check that the HA API is running a curl GET command can used with the endpoint of /api/
 
