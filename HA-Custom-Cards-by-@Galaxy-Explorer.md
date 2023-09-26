@@ -731,7 +731,7 @@ Zone schedule switchpoints shown in a grid
 
 Create a new manual lovelace card and copy the code block and then update the climate entity on line 2 for your given zone. Repeat the process for each zone.
 
-```
+```yaml
 type: custom:button-card
 entity: climate.dining_room
 show_icon: false
