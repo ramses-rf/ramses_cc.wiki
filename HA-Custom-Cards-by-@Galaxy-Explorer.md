@@ -25,7 +25,8 @@ Above example with nine zones displayed
 ## Single Zone Example
 
 The below code block is for a one zone called "living_room". Simply create a new manual lovelace card and copy the code block and then update the climate entity for your zone in just two (2) places, that's it. For a more complete installation see the nine zone example beneath.
-```
+
+```yaml
 type: custom:stack-in-card
 keep:
   background: 'true'
@@ -93,8 +94,6 @@ cards:
             ]]]
       tooltip:
         - font-size: 12px
-
-
 ```
 
 ***
@@ -102,7 +101,7 @@ cards:
 
 As above create a new manual lovelace card and copy the code block and then update the climate "living_room" entities with your own. It is easier just to save the manual card first and then re-edit using the GUI configuration, that way you can see the graphical updates as you update the entities. The number of zones can be increased or decreased as required.
 
-```
+```yaml
 type: grid
 title: Evohome Zone Card
 square: false
