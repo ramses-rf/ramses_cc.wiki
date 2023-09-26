@@ -19,6 +19,7 @@ Above example with nine zones displayed
 ## Prerequisites
 * HACS Community Store https://hacs.xyz/docs/setup/download
 * Button Card by @RomRider https://github.com/custom-cards/button-card
+* Stack In Card by @RomRider https://github.com/custom-cards/stack-in-card
 
 ***
 ## Single Zone Example
