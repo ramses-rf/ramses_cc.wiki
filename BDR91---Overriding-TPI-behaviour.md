@@ -6,8 +6,9 @@ This can be done by adding a second binding to the BDR91, the second binding bei
 To achieve this you need to know the ids, and their hex equivalent, of the BDR91 and the gateway (the HGI80, evofw3-compatible dongle).
 
 The hex equivalent can be found with excel.  With the id of the device in A1 (e.g. `18:136212`), this formula in A2 will give you the hex equivalent (`4A1414`):
+
 ```text
-=DEC2HEX(BITLSHIFT(LEFT(A1,2),18)+VALUE(RIGHT(A1,6)))
+`=DEC2HEX(BITLSHIFT(LEFT(A1,2),18)+VALUE(RIGHT(A1,6)))`
 ```
 
 Alternatively, use this python:
