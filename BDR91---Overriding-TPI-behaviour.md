@@ -3,7 +3,7 @@ There are some circumstances where you may want to override the TPI settings of 
 This can be done by adding a second binding to the BDR91, the second binding being controlled by Home Assistant.  The result is that the relay will be activated whenever either Evohome or Home Assistant enable it - effectively an OR function.
  
 
-To achieve this you need to know the ids, and their hex equivalent, of the BDR91 and the HGI80/SSM.
+To achieve this you need to know the ids, and their hex equivalent, of the BDR91 and the gateway (the HGI80, evofw3-compatible dongle).
 
 The hex equivalent can be found with excel.  With the id of the device in A1 (e.g. `18:136212`), this formula in A2 will give you the hex equivalent (`4A1414`):
 
