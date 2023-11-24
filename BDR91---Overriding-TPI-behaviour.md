@@ -2,7 +2,7 @@
 
 There are some circumstances where you may want to override the TPI behaviour of a BDR91, such as when using one for UFH, or when you have a S-plan configuration with OpenTherm.
 
-This can be done by adding a second binding, the gateway (the USB dongle, aka HGI80, evofw3), to the BDR91, which can be controlled by Home Assistant.  The result is that the relay will be activated whenever either Evohome or Home Assistant enables it - effectively an OR function.
+This can be done by adding a second binding, the gateway (the USB dongle, aka HGI80, evofw3), to the BDR91, which can be controlled by Home Assistant.  The result is that the relay will be activated whenever either Evohome or Home Assistant enables it - effectively a logical OR.
 
 > Do not reset the BDR91 before adding a binding for the gateway *unless* you only want Hone Assistant to control the BDR's TPI.
 
