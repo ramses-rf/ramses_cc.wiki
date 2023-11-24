@@ -34,19 +34,19 @@ I --- 18:000730 --:------ 18:136212 1FC9 012 000008xxxxxx001FC9xxxxxx
 I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
 ```
 
-1. Do not clear any BDR91 bindings
+1. Do not clear the BDR91 bindings, you would normally do (we want the Evohome controller to remain bound)
 2. Prepare the two strings that are required in a text editor you can cut and paste from.  For the example devices these would be
 ```
-I --- 18:000730 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414
-I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFF4A1414
+ I --- 18:000730 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414
+ I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFF4A1414
 ```
 If instead of the BDR91 you are using the older relay HC60NG then you only need the first bind command.
 
 3. Shutdown HA.
 4. Connect your HGI80/SSM to a terminal emulator such as putty or the Arduino IDE, and confirm that you are seeing data packets
 5. Put BDR91 into binding mode (5 second press till red led flashes)
-6. Send the first of the two strings (`I --- 18:000730 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414`)
-7. Wait for the BDR91 to return a W response (`W --- 13:197705 18:136212 --:------ 1FC9 006 003EF0370449`) This step will not take place with the older relay unit. 
+6. Send the first of the two strings (` I --- 18:000730 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414`)
+7. Wait for the BDR91 to return a W response (` W --- 13:197705 18:136212 --:------ 1FC9 006 003EF0370449`) This step will not take place with the older relay unit. 
 8. Send second string (`I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFF4A1414`) This step is not required with the older relay unit. 
 9. BDR91 should now be bound to the HGI80/SSM as well as the Evohome controller - led should have stopped flashing.
 
@@ -69,10 +69,12 @@ This is a sample packet log showing the process.
 ```
 At this stage it is possible to test by sending either of these two strings:
 ```
-I --- 18:000730 --:------ 18:136212 0008 002 00C8  # turn on
-I --- 18:000730 --:------ 18:136212 0008 002 0000  # turn off
+ I --- 18:000730 --:------ 18:136212 0008 002 00C8  # 100% relay demand, aka turn on
+ I --- 18:000730 --:------ 18:136212 0008 002 0000  #   0% relay demand, aka turn off
 ```
 It is worth noting that for some strange reason the green led does not always follow the relay state initially - it seems to take a few cycles for it to behave.
+
+> NOTE: Announcing 100% relay demand (0xC8/2 = 100) should generally enable the relay, but announcing 0% demand may not disable the relay, as there may be some demand from evohome.    
 
 ### Service call
 From within HA, use `ramses_cc.send_packet` to control the BDR91. For example, to enable the CH valve:
