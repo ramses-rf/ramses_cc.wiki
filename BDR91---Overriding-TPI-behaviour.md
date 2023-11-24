@@ -24,7 +24,7 @@ In the details below, the follow example device ids are used:
 * The actual gateway id, e.g. `18:136212` (`4A1414`)
 
 
-### Binding
+### Initial setup - Binding
 The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where `xxxxxx` represents the hex device identifier of the HGI80/SSM.
 
 If instead of the BDR91 you are using the older relay HC60NG then you only need the first bind command. 
