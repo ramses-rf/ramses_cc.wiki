@@ -16,6 +16,6 @@ The simplest way to know if it will work with your (868 MHz-based) system is to 
 
 It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expensive), or a USB dongle running [evofw3](https://github.com/ghoti57/evofw3).
 
-It uses the [ramses_rf](https://github.com/zxdavb/ramses_rf) client library to decode the RAMSES-II protocol used by these devices. Note that other systems, such as HVAC, also use this protocol, YMMV.
+It uses the [ramses_rf](https://github.com/zxdavb/ramses_rf) client library to decode the RAMSES-II (Room Apartment Manager System Engineering Specification) protocol used by these devices. Note that other systems, such as HVAC, also use this protocol, YMMV.
 
 Fan systems from Orcon and IthoDaalderop are also known to use the Honeywell RF-based system. Support for these fans is a work in progress and currently only supported via the bleeding edge releases.
