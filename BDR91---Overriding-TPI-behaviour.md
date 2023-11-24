@@ -1,3 +1,5 @@
+
+
 There are some circumstances where you may want to override the TPI behaviour of a BDR91, such as when using one for UFH, or when you have a S-plan configuration with OpenTherm.
 
 This can be done by adding a second binding, the gateway (the USB dongle, aka HGI80, evofw3), to the BDR91, which can be controlled by Home Assistant.  The result is that the relay will be activated whenever either Evohome or Home Assistant enables it - effectively an OR function.
@@ -22,10 +24,12 @@ In the details below, the follow example device ids are used:
 * The actual gateway id, e.g. `18:136212` (`4A1414`)
 * The sentinel gateway id, `18:000730` (used for sending but will be replaced by the HGI80/SSM)
 
-### The Process
+
+### Binding
 The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where `xxxxxx` represents the hex device identifier of the HGI80/SSM.
+
 If instead of the BDR91 you are using the older relay HC60NG then you only need the first bind command. 
-Note : The HGI80 won't send out a message as another device. You have to use `18:000730` instead. The examples below will work both on the HGI80 and the SSM. 
+
 ```
 I --- 18:000730 --:------ 18:136212 1FC9 012 000008xxxxxx001FC9xxxxxx
 I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
