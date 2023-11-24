@@ -76,7 +76,7 @@ It is worth noting that for some strange reason the green led does not always fo
 
 > NOTE: Announcing 100% relay demand (0xC8/2 = 100) should generally enable the relay, but announcing 0% demand may not disable the relay, as there may be some demand from evohome.    
 
-### Service call
+### Ongoing use - Service call
 From within HA, use `ramses_cc.send_packet` to control the BDR91. For example, to enable the CH valve:
 
 ```yaml
