@@ -130,3 +130,5 @@ One issue you may find is that the BDR91 thinks it has lost connection with the 
   mode: single
 ```
 
+### References
+https://www.automatedhome.co.uk/vbulletin/showthread.php?6662-Override-BDR91-TPI-mode
