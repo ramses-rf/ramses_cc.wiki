@@ -1,4 +1,4 @@
-
+> Note : The behaviour of **ramses_cc** has changed with respect to addr0 and the sentinel gateway address. This Wiki is a WIP. 
 
 There are some circumstances where you may want to override the TPI behaviour of a BDR91, such as when using one for UFH, or when you have a S-plan configuration with OpenTherm.
 
