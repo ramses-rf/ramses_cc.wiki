@@ -1,15 +1,16 @@
-There are some circumstances where you may want to override the TPI settings of a BDR91, such as when using one for UFH, or when you have a S-plan configuration with OpenTherm.
+There are some circumstances where you may want to override the TPI behaviour of a BDR91, such as when using one for UFH, or when you have a S-plan configuration with OpenTherm.
 
-This can be done by adding a second binding to the BDR91, the second binding being controlled by Home Assistant.  The result is that the relay will be activated whenever either Evohome or Home Assistant enable it - effectively an OR function.
- 
+This can be done by adding a second binding, the gateway (the USB dongle, aka HGI80, evofw3), to the BDR91, which can be controlled by Home Assistant.  The result is that the relay will be activated whenever either Evohome or Home Assistant enables it - effectively an OR function.
+
+> Do not reset the BDR91 before adding a binding for the gateway *unless* you only want Hone Assistant to control the BDR's TPI.
 
 To achieve this you need to know the ids, and their hex equivalent, of the BDR91 and the gateway (the HGI80, evofw3-compatible dongle).
 
-The hex equivalent can be found with excel.  With the id of the device in A1 (e.g. `18:136212`), this formula in A2 will give you the hex equivalent (`4A1414`):
+The hex equivalent can be found with MS Excel.  With the id of the device in cell A1 (e.g. `18:136212`), this formula in A2 will give you the hex equivalent (`4A1414`):
 
     =DEC2HEX(BITLSHIFT(LEFT(A1,2),18)+VALUE(RIGHT(A1,6)))
 
-Alternatively, use this python:
+Alternatively, use this python code:
 ```python
 device_id = '18:136212' # a.k.a. 4A1414
 print(f"{(int(device_id[:2]) << 18) + int(device_id[-6:]):0>6X}")
@@ -18,8 +19,8 @@ print(f"{(int(device_id[:2]) << 18) + int(device_id[-6:]):0>6X}")
 
 In the details below, the follow example device ids are used:
 * The BDR91 Relay used for appliance control, e.g. `13:197705` (`370449`), a.k.a. boiler relay
-* The actual HGI80/SSM, e.g. `18:136212` (`4A1414`)
-* The sentinel HGI80 id, `18:000730` (used for sending but will be replaced by the HGI80/SSM)
+* The actual gateway id, e.g. `18:136212` (`4A1414`)
+* The sentinel gateway id, `18:000730` (used for sending but will be replaced by the HGI80/SSM)
 
 ### The Process
 The binding process involves sending a command, waiting for a response, and then sending an acknowledgment.  The two strings you need to send are of the form below, where `xxxxxx` represents the hex device identifier of the HGI80/SSM.
