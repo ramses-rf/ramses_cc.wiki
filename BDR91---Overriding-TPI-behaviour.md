@@ -43,8 +43,8 @@ I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFFxxxxxx
 If instead of the BDR91 you are using the older relay HC60NG then you only need the first bind command.
 
 3. Shutdown HA.
-4. Connect your HGI80/SSM to a terminal emulator such as putty or the Arduino IDE, and confirm that you are seeing data packets
-5. Put BDR91 into binding mode (5 second press till red led flashes)
+4. Connect your HGI80/SSM to a terminal emulator such as putty or the Arduino IDE, and confirm that you are seeing data packets.
+5. Put BDR91 into binding mode (5 second press till red led flashes).
 6. Send the first of the two strings (` I --- 18:000730 --:------ 18:136212 1FC9 012 0000084A1414001FC94A1414`)
 7. Wait for the BDR91 to return a W response (` W --- 13:197705 18:136212 --:------ 1FC9 006 003EF0370449`) This step will not take place with the older relay unit. 
 8. Send second string (`I --- 18:000730 13:197705 --:------ 1FC9 006 00FFFF4A1414`) This step is not required with the older relay unit. 
