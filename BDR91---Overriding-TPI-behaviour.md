@@ -19,7 +19,7 @@ print(f"{(int(device_id[:2]) << 18) + int(device_id[-6:]):0>6X}")
 ```
 
 
-In the details below, the follow example device ids are used:
+In the details below, the following example device ids are used:
 * The BDR91 Relay used for appliance control, e.g. `13:197705` (`370449`), a.k.a. boiler relay
 * The actual gateway id, e.g. `18:136212` (`4A1414`)
 
