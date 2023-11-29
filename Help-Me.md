@@ -3,15 +3,19 @@ Here are the basics:
  - check your [known_list](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-known_list-configured-correctly) (if any)
  - check your [schema](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-schema-configured-correctly) (if any)
 
+If required, have a look at the [troubleshooting](https://github.com/zxdavb/ramses_cc/wiki/4.-Troubleshooting-&-Logging) wiki.
+
 ## Do you have **packet.log**?
 
-You need to get this working before bothering with anything else.
+> You need to get this working before bothering with anything else.
 
-Is your serial port configured correctly? Is your packet log configured correctly?
+Is your serial port configured correctly? For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#serial_port)
+
+Is your packet log configured correctly? For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log)
 
 ## Is your `known_list` configured correctly? 
 
-Enforcing a *valid* `known_list` is strongly recommended, but mis-configuring it will cause real headaches. 
+> Enforcing a *valid* `known_list` is strongly recommended, but mis-configuring it will cause real headaches. 
 
 The device id of:
  - your devices, 
@@ -26,7 +30,9 @@ For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-co
 
 ## Is your **schema** configured correctly? 
 
-The system will build a schema automatically, except as below. Many problems are caused when a schema is over-configured. It should be a simple as required, and exclude all information that can be auto-discovered.
+> The system will build a schema automatically, except as below. Many problems are caused when a schema is over-configured. 
+
+The schema should be minimal: as simple as required, and exclude all information that can be auto-discovered.
 
 For **evohome** (CH/DHW) systems, this means _only_:
  - the controller (and only if it is a zone sensor) and 
