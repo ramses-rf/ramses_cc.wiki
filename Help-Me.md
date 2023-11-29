@@ -1,5 +1,5 @@
 Here are the basics:
- - ensure you've a functional [packet log](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#do-you-have-packetlog)
+ - ensure you've a [packet log](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#do-you-have-packetlog) that is being populated with data
  - check your [known_list](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-known_list-configured-correctly) (if any)
  - check your [schema](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-schema-configured-correctly) (if any)
 
