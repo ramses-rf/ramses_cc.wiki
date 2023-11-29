@@ -9,7 +9,7 @@ The device id of:
 
 ... _must_ be in the `known_list`, _before_ you set `enforce_known_list: true`.
 
-> Your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value.
+> **NOTE:** your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value.
 
 For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#known_list)
 
