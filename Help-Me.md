@@ -5,7 +5,7 @@ Here is the check list that will solve most problems:
 
 If required, have a look at the [troubleshooting](https://github.com/zxdavb/ramses_cc/wiki/4.-Troubleshooting-&-Logging) wiki.
 
-If you still have issues, and can't find an answer on this wiki, reach out on the HA forum.
+If you still have issues, and can't find an answer on this wiki, reach out on the HA forum, or raise an issue on this repo.
 
 If you notice any issues with this wiki, please report them, so they can be corrected.
 
