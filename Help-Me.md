@@ -9,7 +9,7 @@ If you still have issues, and can't find an answer on this wiki, reach out on th
 
 If you notice any issues with this wiki, please report them, so they can be corrected.
 
-## Do you have **packet.log**?
+## Do you have **packet log**?
 
 > You need to get this working before bothering with anything else.
 
@@ -17,7 +17,7 @@ Is your `serial_port` configured correctly? For more information, see [serial_po
 
 Is your `packet_log` configured correctly? For more information, see [packet_log](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log).
 
-## Is your `known_list` configured correctly? 
+## Is your **`known_list`** configured correctly? 
 
 > Enforcing a *valid* `known_list` is strongly recommended, but mis-configuring it will cause real headaches. 
 
