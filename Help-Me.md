@@ -11,6 +11,8 @@ The device id of:
 
 > Your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value.
 
+For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#known_list)
+
 ## Is your **schema** configured correctly? 
 
 The system will build a schema automatically, except as below. Many problems are caused when a schema is over-configured. It should be a simple as required, and exclude all information that can be auto-discovered.
@@ -40,3 +42,5 @@ ramses_cc:
 ```
 
 The above is not _required_ (the system will be no more effective), but will be beneficial (the system will be more efficient).
+
+For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#system-schemas)
