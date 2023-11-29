@@ -1,8 +1,8 @@
-Welcome to the **ramses_cc** wiki!
+## Welcome to the **ramses_cc** wiki!
 
-> Note: some of these pages may be dated: YMMV!
+> If you are stuck, start with the [help](https://github.com/zxdavb/ramses_cc/wiki/Help-Me) page.
 
-Please do feel feel to update anything that you think could be corrected / improved.
+Note: some of these pages may be dated: YMMV! _Please do feel feel to update anything that you think could be corrected / improved._
 
 ## Overview
 This is a HA custom component that works with some Honeywell RF-based systems such as **Evohome**, **Sundial**, **Hometronic**, and many others. 
