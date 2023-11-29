@@ -39,4 +39,4 @@ ramses_cc:
   orphans_hvac: [20:123456, 24:12356, 37:123456]
 ```
 
-The above is not required (the system will be no more effective), but will be beneficial (the system will be more efficient).
+The above is not _required_ (the system will be no more effective), but will be beneficial (the system will be more efficient).
