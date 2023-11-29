@@ -32,7 +32,7 @@ For **evohome** (CH/DHW) systems, this means _only_:
  - the controller (and only if it is a zone sensor) and 
  - the OTB (if you have one) 
 
-For example:
+For _example_:
 ```yaml
 ramses_cc:
   01:123456:
@@ -46,7 +46,7 @@ ramses_cc:
 
 For HVAC (but not so much for CH/DHW), it can be useful to add them to the schema as orphans.
 
-For example:
+For _example_:
 ```yaml
 ramses_cc:
   orphans_hvac: [20:123456, 24:12356, 37:123456]
