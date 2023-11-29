@@ -17,7 +17,7 @@ For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-co
 
 The system will build a schema automatically, except as below. Many problems are caused when a schema is over-configured. It should be a simple as required, and exclude all information that can be auto-discovered.
 
-For **evohome** (CH/DHW) systems, this means only:
+For **evohome** (CH/DHW) systems, this means _only_:
  - the controller (and only if it is a zone sensor) and 
  - the OTB (if you have one) 
 
