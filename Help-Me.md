@@ -19,9 +19,21 @@ For **evohome** (CH/DHW) systems, the only:
  - the controller (and only if it is a zone sensor) and 
  - the OTB (if you have one) 
 
+For example:
+```yaml
+ramses_cc:
+  01:123456:
+    system:
+      appliance_control: 10:123456
+    zones:
+      "01": {sensor: 01:123456}
+```
+
 ... should be in the schema - very rarely, there are exceptions to this rule.
 
 For HVAC (but not so much for CH/DHW), it can be useful to add them to the schema as orphans.
+
+For example:
 ```yaml
 ramses_cc:
   orphans_hvac: [20:123456, 24:12356, 37:123456]
