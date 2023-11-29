@@ -9,9 +9,9 @@ If required, have a look at the [troubleshooting](https://github.com/zxdavb/rams
 
 > You need to get this working before bothering with anything else.
 
-Is your serial port configured correctly? For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#serial_port)
+Is your `serial_port` configured correctly? For more information, see [serial_port](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#serial_port).
 
-Is your packet log configured correctly? For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log)
+Is your `packet_log` configured correctly? For more information, see [packet_log](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log).
 
 ## Is your `known_list` configured correctly? 
 
