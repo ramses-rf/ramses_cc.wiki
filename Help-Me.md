@@ -1,3 +1,9 @@
+Here are the basics:
+ - [known_list](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-known_list-configured-correctly)
+ - [schema](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-schema-configured-correctly)
+
+
+
 ## Do you have **packet.log**
 
 You need to get this working before bothering with anything else.
