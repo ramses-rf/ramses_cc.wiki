@@ -21,4 +21,10 @@ For **evohome** (CH/DHW) systems, the only:
 
 ... should be in the schema - very rarely, there are exceptions to this rule.
 
-For HVAC, it can be useful to add them to the schema as orphans.
+For HVAC (but not so much for CH/DHW), it can be useful to add them to the schema as orphans.
+```yaml
+ramses_cc:
+  orphans_hvac: [20:123456, 24:12356, 37:123456]
+```
+
+The above is not required (the system will be no more effective), but will be beneficial (the system will be more efficient).
