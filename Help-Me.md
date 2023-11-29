@@ -1,6 +1,6 @@
-## Something is wrong with my system/configuration:
+## Is your `known_list` configured correctly? 
 
-### Is your `known_list` configuration correct? 
+Enforcing a *valid* `known_list` is strongly recommended, but mis-configuring it will cause real headaches. 
 
 The device id of:
  - your devices, 
@@ -11,9 +11,11 @@ The device id of:
 
 > Your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value.
 
-### Is your **schema** correct? 
+## Is your **schema** configured correctly? 
 
-For **evohome** (CH/DHW) systems, only:
+The system will build a schema automatically, except as below. Many problems are caused when a schema is over-configured. It should be a simple as required, and exclude all information that can be auto-discovered.
+
+For **evohome** (CH/DHW) systems, the only:
  - the controller (and only if it is a zone sensor) and 
  - the OTB (if you have one) 
 
