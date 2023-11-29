@@ -5,6 +5,8 @@ Here are the basics:
 
 If required, have a look at the [troubleshooting](https://github.com/zxdavb/ramses_cc/wiki/4.-Troubleshooting-&-Logging) wiki.
 
+If you notice any issues with this wiki, please report them, so they can be corrected.
+
 ## Do you have **packet.log**?
 
 > You need to get this working before bothering with anything else.
