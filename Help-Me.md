@@ -1,3 +1,7 @@
+## Do you have **packet.log**
+
+You need to get this working before bothering with anything else.
+
 ## Is your `known_list` configured correctly? 
 
 Enforcing a *valid* `known_list` is strongly recommended, but mis-configuring it will cause real headaches. 
