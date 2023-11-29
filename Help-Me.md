@@ -30,7 +30,7 @@ The device id of:
 
 > **NOTE:** your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value.
 
-For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#known_list)
+For more information, see [known_list](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#known_list).
 
 ## Is your **schema** configured correctly? 
 
@@ -64,4 +64,4 @@ ramses_cc:
 
 The above is not _required_ (the system will be no more effective), but will be beneficial (the system will be more efficient).
 
-For more information, see: [here](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#system-schemas)
+For more information, see [schema](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#system-schemas).
