@@ -26,7 +26,7 @@ Is your `packet_log` configured correctly? For more information, see [packet_log
 
 > **NOTE:** _Enforcing_ a *valid* `known_list` is strongly recommended, but mis-configuring it <u>will</u> cause real headaches. 
 
-The obvious thing to do is to have `enforce_known_list: false` (the default), and to remove and `block_list`, and see what happens (there shouldn't be any need to remove a `known_list`).
+The obvious thing to do is to have `enforce_known_list: false` (the default), and to remove the `block_list`, and see what happens (there shouldn't be any need to remove a `known_list`).
 
 _Before_ you set `enforce_known_list: true`, the device id of:
  - your devices, 
