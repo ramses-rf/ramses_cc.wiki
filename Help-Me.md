@@ -35,7 +35,7 @@ _Before_ you set `enforce_known_list: true`, the device id of:
  - _all_ your devices (includes your gateway), and 
  - _nothing but_ your devices 
 
-... _must_ be in the `known_list`, .
+... _must_ be in the `known_list`.
 
 > **NOTE:** your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value ().
 
