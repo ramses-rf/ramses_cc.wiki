@@ -20,9 +20,9 @@ ramses_cc:
   packet_log: packet.log
 ```
 
-Is your `serial_port` configured correctly? For more information, see [serial_port](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#serial_port).
+Is your `serial_port` configured correctly? For more information, see [serial_port configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#serial_port).
 
-Is your `packet_log` configured correctly? For more information, see [packet_log](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log).
+Is your `packet_log` configured correctly? For more information, see [packet_log configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log).
 
 ## Is your **`known_list`** configured correctly? 
 
