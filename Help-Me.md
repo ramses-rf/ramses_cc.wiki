@@ -1,4 +1,4 @@
-Here is the check list that will solve most problems:
+Here is the checklist that will solve most problems:
  - ensure you've a [packet log](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#do-you-have-packetlog) that is being populated with data
  - check your [known_list](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-known_list-configured-correctly) (if any)
  - check your [schema](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-schema-configured-correctly) (if any)
@@ -19,16 +19,18 @@ Is your `packet_log` configured correctly? For more information, see [packet_log
 
 ## Is your **`known_list`** configured correctly? 
 
-> **NOTE:** Enforcing a *valid* `known_list` is strongly recommended, but mis-configuring it <u>will</u> cause real headaches. 
+> **NOTE:** _Enforcing_ a *valid* `known_list` is strongly recommended, but mis-configuring it <u>will</u> cause real headaches. 
 
-The device id of:
+The obvious thing to do is to have `enforce_known_list: false` (the default), and to remove and `block_list`, and see what happens (there shouldn't be any need to remove a `known_list`).
+
+_Before_ you set `enforce_known_list: true`, the device id of:
  - your devices, 
  - _all_ your devices (includes your gateway), and 
  - _nothing but_ your devices 
 
-... _must_ be in the `known_list`, _before_ you set `enforce_known_list: true`.
+... _must_ be in the `known_list`, .
 
-> **NOTE:** your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value.
+> **NOTE:** your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value ().
 
 For more information, see [known_list](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#known_list).
 
