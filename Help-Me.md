@@ -9,7 +9,7 @@ If you still have issues, and can't find an answer on this wiki, reach out on th
 
 If you notice any issues with this wiki, please report them, so they can be corrected.
 
-## Do you have **packet log**?
+## Do you have packets being logged?
 
 > **NOTE:** You need to get this working before bothering with anything else.
 
