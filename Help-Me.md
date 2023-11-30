@@ -13,7 +13,7 @@ If you still have issues, and can't find an answer on this wiki, reach out on th
 
 You could start with this _absolute minimal_ configuration (NB: your serial port name may be different).
 
-For _example_:
+For _example_ (i.e. _your_ serial port name may be different):
 ```yaml
 ramses_cc:
   serial_port: /dev/serial/by-id/usb-SparkFun_evofw3_atmega32u4-if00
