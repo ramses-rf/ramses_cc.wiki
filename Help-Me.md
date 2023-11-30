@@ -19,7 +19,7 @@ Is your `packet_log` configured correctly? For more information, see [packet_log
 
 ## Is your **`known_list`** configured correctly? 
 
-> Enforcing a *valid* `known_list` is strongly recommended, but mis-configuring it will cause real headaches. 
+> Enforcing a *valid* `known_list` is strongly recommended, but mis-configuring it <u>will</u> cause real headaches. 
 
 The device id of:
  - your devices, 
