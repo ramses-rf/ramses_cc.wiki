@@ -13,6 +13,13 @@ If you notice any issues with this wiki, please report them, so they can be corr
 
 > **NOTE:** You need to get this working before bothering with anything else.
 
+You could start with this _absolute minimal_ configuration (NB: your serial port name may be different):
+```yaml
+ramses_cc:
+  serial_port: /dev/serial/by-id/usb-SparkFun_evofw3_atmega32u4-if00
+  packet_log: packet.log
+```
+
 Is your `serial_port` configured correctly? For more information, see [serial_port](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#serial_port).
 
 Is your `packet_log` configured correctly? For more information, see [packet_log](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log).
