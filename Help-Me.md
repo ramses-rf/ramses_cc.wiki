@@ -24,23 +24,6 @@ Is your `serial_port` configured correctly? For more information, see [serial_po
 
 Is your `packet_log` configured correctly? For more information, see [packet_log configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log).
 
-## Is your **`known_list`** configured correctly? 
-
-> **NOTE:** _Enforcing_ a *valid* `known_list` is strongly recommended, but mis-configuring it <u>will</u> cause real headaches. 
-
-The obvious thing to do is to have `enforce_known_list: false` (the default), and to remove the `block_list`, and see what happens (there shouldn't be any need to remove a `known_list`).
-
-_Before_ you set `enforce_known_list: true`, the device id of:
- - your devices, 
- - _all_ your devices (includes your gateway), and 
- - _nothing but_ your devices 
-
-... _must_ be in the `known_list`.
-
-> **NOTE:** your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value ().
-
-For more information, see [known_list configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#known_list).
-
 ## Is your **schema** configured correctly? 
 
 > **NOTE:** The system will build a schema automatically, except as below. Many problems are caused when a schema is over-configured. 
@@ -74,3 +57,20 @@ ramses_cc:
 The above is not _required_ (the system will be no more effective), but will be beneficial (the system will be more efficient).
 
 For more information, see [schema configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#system-schemas).
+
+## Is your **`known_list`** configured correctly? 
+
+> **NOTE:** _Enforcing_ a *valid* `known_list` is strongly recommended, but mis-configuring it <u>will</u> cause real headaches. 
+
+The obvious thing to do is to have `enforce_known_list: false` (the default), and to remove the `block_list`, and see what happens (there shouldn't be any need to remove a `known_list`).
+
+_Before_ you set `enforce_known_list: true`, the device id of:
+ - your devices, 
+ - _all_ your devices (includes your gateway), and 
+ - _nothing but_ your devices 
+
+... _must_ be in the `known_list`.
+
+> **NOTE:** your gateway device id starts with `18:` but is _not_ `18:000730` - that is a sentinel value ().
+
+For more information, see [known_list configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#known_list).
