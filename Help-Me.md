@@ -13,7 +13,7 @@ Once you have a packet log, you can confirm packets are being Rx/Tx, and get use
 
 For example:
 ```
-> cat packet.log | grep ' 01:' | head  # for HVAC, try' 18:' 
+> cat packet.log | grep ' 01:' | head  # for HVAC, try ' 18:' 
 ...
 > cat packet.log | grep ' 1F09 ' | head  # for HVAC, use ' 31D' 
 ...
