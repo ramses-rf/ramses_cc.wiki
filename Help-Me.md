@@ -1,7 +1,7 @@
 Here is the checklist that will solve most problems:
  - ensure you have a [packet log](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#do-you-have-packetlog) that is being populated with data
- - check your configured [schema](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-schema-configured-correctly) (if any)
- - check your configured [known_list](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-known_list-configured-correctly) (if any)
+ - check your configured [schema](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-schema-configured-correctly) (if you have one)
+ - check your configured [known_list](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-known_list-configured-correctly) (if you have one)
 
 If required, have a look at the [troubleshooting](https://github.com/zxdavb/ramses_cc/wiki/4.-Troubleshooting-&-Logging) wiki.
 
