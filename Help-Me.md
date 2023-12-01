@@ -9,6 +9,12 @@ If you still have issues, and can't find an answer on this wiki, reach out on th
 
 ## Do you have packets being logged?
 
+Once you have a packet log, you can get useful information from it:
+```
+> cat packet.log | grep ' 01:' | head
+...
+```
+
 > **NOTE:** You need to get this working before bothering with anything else.
 
 You could start with this _absolute minimal_ configuration (NB: your serial port name may be different).
@@ -23,12 +29,6 @@ ramses_cc:
 Is your `serial_port` configured correctly? For more information, see [serial_port configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#serial_port).
 
 Is your `packet_log` configured correctly? For more information, see [packet_log configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log).
-
-Once you have a packet log, you can get useful information from it:
-```
-> cat packet.log | grep ' 01:' | head
-...
-```
 
 ## Is your **schema** configured correctly? 
 
