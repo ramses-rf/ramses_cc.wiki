@@ -11,7 +11,9 @@ If you still have issues, and can't find an answer on this wiki, reach out on th
 
 Once you have a packet log, you can confirm packets are being Rx/Tx, and get useful information from it:
 ```
-> cat packet.log | grep ' 01:' | head
+> cat packet.log | grep ' 01:' | head  # for HVAC, try' 18:' 
+...
+> cat packet.log | grep ' 1F09 ' | head  # for HVAC, use ' 31D' 
 ...
 ```
 
