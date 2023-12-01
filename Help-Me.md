@@ -24,6 +24,12 @@ Is your `serial_port` configured correctly? For more information, see [serial_po
 
 Is your `packet_log` configured correctly? For more information, see [packet_log configuration](https://github.com/zxdavb/ramses_cc/wiki/2.-configuration.yaml#packet_log).
 
+Once you have a packet log, you can get useful information from it:
+```
+> cat packet.log | grep ' 01:' | head
+...
+```
+
 ## Is your **schema** configured correctly? 
 
 > **NOTE:** The system will build a schema automatically, except as below. Many problems are caused when a schema is over-configured. 
