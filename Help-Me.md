@@ -34,6 +34,8 @@ For **evohome** (CH/DHW) systems, this means _only_:
  - the controller (and only if it is a zone sensor) and 
  - the OTB (if you have one) 
 
+... should be in the schema - very rarely, there are exceptions to this rule.
+
 For example (_your_ device ids will be different):
 ```yaml
 ramses_cc:
@@ -43,8 +45,6 @@ ramses_cc:
     zones:
       "01": {sensor: 01:123456}
 ```
-
-... should be in the schema - very rarely, there are exceptions to this rule.
 
 For HVAC (but not so much for CH/DHW), it can be useful to add them to the schema as orphans.
 
