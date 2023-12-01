@@ -1,4 +1,4 @@
-Here is the checklist that will solve most problems:
+Here is a checklist that will solve most problems:
  - ensure you have a [packet log](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#do-you-have-packetlog) that is being populated with data
  - if you have one, check your configured [schema](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-schema-configured-correctly)
  - if you have one, check your configured [known_list](https://github.com/zxdavb/ramses_cc/wiki/Help-Me#is-your-known_list-configured-correctly)
