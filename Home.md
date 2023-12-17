@@ -18,4 +18,4 @@ It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expensive), 
 
 It uses the [ramses_rf](https://github.com/zxdavb/ramses_rf) client library to decode the RAMSES-II (Room Apartment Manager System Engineering Specification) protocol used by these devices. Note that other systems, such as HVAC, also use this protocol, YMMV.
 
-Fan systems from Orcon and IthoDaalderop are also known to use the Honeywell RF-based system. Support for these fans is a work in progress and currently only supported via the bleeding edge releases.
+HVAC systems from Orcon, Nuaire and Itho Daalderop are also known to use the RAMSES II protocol.
