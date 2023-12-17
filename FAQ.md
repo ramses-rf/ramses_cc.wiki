@@ -1,4 +1,4 @@
-### Why can't I see the Controller's temperature sensor
+### Why can't I see the Controller's temperature sensor?
 Q: I use the controller as the sensor for the zone. So being able to see [the] value [of the controller sensor] would be useful?
 
 TL;DR: **it is simply not possible to see the value of the controller's temperature sensor**
@@ -22,7 +22,7 @@ This is why the temperature Sensor entities have names like
 
 BTW, there are other devices that have temperature sensors that have nothing to do with zones, such as the DHW sensor.
 
-### Why do some devices show as the wrong type
+### Why do some devices show as the wrong type?
 Q: I see that one or more of my devices in Home Assistant doesn't match with my setup (probably a zone setup changed in your controller), how to fix this?
 
 A new schema has to be build by ramses_cc. To initiate this you need to add 'restore_state: false' to your configuration and restart Home Assistant. After the restart your entities should match with your heating setup. You can remove the line so that the state will be restored in the future (or set the value to true).
