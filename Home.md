@@ -14,7 +14,7 @@ The simplest way to know if it will work with your (868 MHz-based) system is to 
  - BDR91A: Wireless Relay
  - HC60NG: Wireless Relay (older hardware version)
 
-It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expensive), or a USB dongle running [evofw3](https://github.com/ghoti57/evofw3).
+It requires a serial-to-RF devices, either a Honeywell HGI80 (rare, expensive), or a [USB dongle](https://indalo-tech.onlineweb.shop/product/ssm-d2) running [evofw3](https://github.com/ghoti57/evofw3).
 
 It uses the [ramses_rf](https://github.com/zxdavb/ramses_rf) client library to decode the RAMSES-II (Room Apartment Manager System Engineering Specification) protocol used by these devices. Note that other systems, such as HVAC, also use this protocol, YMMV.
 
