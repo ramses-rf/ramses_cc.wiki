@@ -62,7 +62,7 @@ This step is necessary, because the `data_value` duration can only be set in the
 
 4) Create the second script for the temporary preset_mode.
 
-***Be careful to change the entity_ids of input_number (slider) and input_text according to your setting.***
+***Be careful to change the `entity_ids` of `input_number` (slider) and `input_text` according to your setting.***
 
 ```yaml
  alias: Ramses simple thermostat temporary
