@@ -1,7 +1,7 @@
 ## Always have hot water
 Below is an automation that will turn on the dhw using boost to reheat the water when it drops below 46 degrees.
 
-```
+```yaml
 id: '1642243052302'
 alias: Hot Water
 description: ''
