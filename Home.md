@@ -1,6 +1,6 @@
 ## Welcome to the **ramses_cc** wiki!
 
-> If you are stuck, start with the [help](2.-I'm-stuck:-Help-me) page.
+> If you are stuck, start with the [help](/2.-I'm-stuck:-Help-me) page.
 
 Note: some of these pages may be dated: YMMV! _Please do feel feel to update anything that you think could be corrected / improved._
 
