@@ -10,11 +10,12 @@ Lovelace ramses_cc example
 
 The same slider and toggle are used for '''all''' thermostats.
 
+```yaml
   input_number:
     min: 15.0
     max: 720.0
     name: ramses_duration_slider
-    icon: "mdi:timer
+    icon: mdi:timer
     step: 15.0
     unit_of_measurement: minutes
     mode: slider
@@ -27,6 +28,7 @@ The same slider and toggle are used for '''all''' thermostats.
     max: 20
     mode: text
     #id: ramses_preset_mode (Again, I believe that entity_id can only be set using helper)
+```
 
 3) Create the first script for permanently changing the temperature.
 This script is only executed if you selected permanent preset_mode. The temporary script is also called but will only be executed if the temporary preset_mode has been selected.
@@ -34,6 +36,7 @@ This step is necessary, because the data_value duration can only be set in the t
 
 '''Be careful to change the entity_ids of input_text according to your setting.'''
 
+```yaml
  alias: Ramses simple thermostat
  sequence:
   - service: script.ramses_simple_thermostat_temporary
@@ -53,11 +56,12 @@ This step is necessary, because the data_value duration can only be set in the t
           temporary_override
         {% endif %}
  mode: single
-
+```
 
 4) Create the second script for the temporary preset_mode.
 '''Be careful to change the entity_ids of input_number (slider) and input_text according to your setting.'''
 
+```yaml
  alias: Ramses simple thermostat temporary
  sequence:
   - condition: template
@@ -69,6 +73,7 @@ This step is necessary, because the data_value duration can only be set in the t
       mode: temporary_override
       duration: '{{states(''input_number.ramses_duration_slider'') | int}}'
  mode: single
+```
 
 5) Create the lovelace cards for each thermostat.
 
@@ -78,6 +83,7 @@ There are 4 locations to change xxxxx with the id of the thermostat.
 '''Be careful to change the entity_ids of input_number (slider), input_text and both scripts according to your setting.'''
 You can also change the entity_id in order to show the battery level and the heat demand of the thermostat. (In this script it is called binary_sensor.04_yyyyy_battery and sensor.04_yyyyy_heat_demand.)
 
+```yaml
  type: vertical-stack
  cards:
   - type: 'custom:simple-thermostat'
@@ -185,3 +191,4 @@ You can also change the entity_id in order to show the battery level and the hea
   - type: 'custom:slider-entity-row'
     name: Duration
     entity: input_number.ramses_duration_slider
+```
