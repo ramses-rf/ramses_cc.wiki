@@ -36,7 +36,7 @@ This script is only executed if you selected permanent `preset_mode`. The tempor
 
 This step is necessary, because the `data_value` duration can only be set in the temporary `preset_mode`.
 
-***Be careful to change the entity_ids of input_text according to your setting.***
+***Be careful to change the `entity_ids` of `input_text` according to your setting.***
 
 ```yaml
  alias: Ramses simple thermostat
