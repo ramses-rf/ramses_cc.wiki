@@ -6,9 +6,9 @@ Lovelace ramses_cc example
 
 - slider-entity-row by @thomasloven https://github.com/thomasloven/lovelace-slider-entity-row
 
-2) In a second step, you should create one '''input_number''' as slider and one '''input_text''' using either helper or configuration.yaml.
+2) In a second step, you should create one `input_number` as slider and one `input_text` using either helper or configuration.yaml.
 
-The same slider and toggle are used for '''all''' thermostats.
+The same slider and toggle are used for ***all*** thermostats.
 
 ```yaml
   input_number:
@@ -31,10 +31,12 @@ The same slider and toggle are used for '''all''' thermostats.
 ```
 
 3) Create the first script for permanently changing the temperature.
-This script is only executed if you selected permanent preset_mode. The temporary script is also called but will only be executed if the temporary preset_mode has been selected.
-This step is necessary, because the data_value duration can only be set in the temporary preset_mode.
 
-'''Be careful to change the entity_ids of input_text according to your setting.'''
+This script is only executed if you selected permanent `preset_mode`. The temporary script is also called but will only be executed if the temporary `preset_mode` has been selected.
+
+This step is necessary, because the `data_value` duration can only be set in the temporary `preset_mode`.
+
+***Be careful to change the entity_ids of input_text according to your setting.***
 
 ```yaml
  alias: Ramses simple thermostat
@@ -59,7 +61,8 @@ This step is necessary, because the data_value duration can only be set in the t
 ```
 
 4) Create the second script for the temporary preset_mode.
-'''Be careful to change the entity_ids of input_number (slider) and input_text according to your setting.'''
+
+***Be careful to change the entity_ids of input_number (slider) and input_text according to your setting.***
 
 ```yaml
  alias: Ramses simple thermostat temporary
@@ -77,11 +80,13 @@ This step is necessary, because the data_value duration can only be set in the t
 
 5) Create the lovelace cards for each thermostat.
 
-'''Replace xxxxx in climate.xxxxx with the entity_id of your thermostat.'''
+***Replace xxxxx in climate.xxxxx with the entity_id of your thermostat.***
+
 There are 4 locations to change xxxxx with the id of the thermostat.
 
-'''Be careful to change the entity_ids of input_number (slider), input_text and both scripts according to your setting.'''
-You can also change the entity_id in order to show the battery level and the heat demand of the thermostat. (In this script it is called binary_sensor.04_yyyyy_battery and sensor.04_yyyyy_heat_demand.)
+***Be careful to change the `entity_ids` of `input_number` (slider), `input_text` and both scripts according to your setting.***
+
+You can also change the `entity_id` in order to show the battery level and the heat demand of the thermostat. (In this script it is called `binary_sensor.04_yyyyy_battery` and `sensor.04_yyyyy_heat_demand`.)
 
 ```yaml
  type: vertical-stack
