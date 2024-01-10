@@ -1,19 +1,25 @@
-Created for a Nuaire PIV unit to manage the 4 way remote
+Created for simple Nuaire PIV remote and card to use the functions of the 4 way remote
 
-Images to be added later on 
+![](https://github.com/behold81/Home-Assistant-Images/blob/main/PIV%20Card/HA%20Card.png)
+
+It displays all for modes as show in these images:
+
+![](https://github.com/behold81/Home-Assistant-Images/blob/main/PIV%20Card/HeatAutoNormal.gif) ![](https://github.com/behold81/Home-Assistant-Images/blob/main/PIV%20Card/HeatOffNormal.gif) 
+
+![](https://github.com/behold81/Home-Assistant-Images/blob/main/PIV%20Card/HeatAutoBoost.gif) ![](https://github.com/behold81/Home-Assistant-Images/blob/main/PIV%20Card/HeatOffBoost.gif) 
 
 Using 5 images to create a card, Transparent as a default for Off and then the 4 possible states for the PIV Unit. Auto Heat, Heat Off, Boost or Normal mode. 
 
-Pre-Requisites:
+### Pre-Requisites:
 
 1. Config Template Card from HACS - https://github.com/iantrich/config-template-card
-2. 5 Images/Gifs, HeatOffNormal, HeatAutoNormal, HeatOffBoost, HeatAutoBoost, Transparant
-3. 2 switch/toggle Helpers - piv_heater and piv_boost
+2. 5 Images/Gifs, HeatOffNormal, HeatAutoNormal, HeatOffBoost, HeatAutoBoost, Transparant - https://github.com/behold81/Home-Assistant-Images
+3. Creation of 2 switch/toggle Helpers - piv_heater and piv_boost
 
-Automations
+# Automations
 
 I use Node red but I will explain the automations setup. 
-PIV_Heater
+_**PIV_Heater**_
  - When Turned on/off > Call Service 
 ```
 service: ramses_cc.send_command
@@ -24,7 +30,7 @@ data:
   delay_secs: 0.2
 ```
 
-PIV_Boost
+_**PIV_Boost**_
  - When Turned on > Call Service 
 ```
 service: ramses_cc.send_command
@@ -45,6 +51,8 @@ data:
   delay_secs: 0.2
 ```
 you also can and should kill the timer as you need a new timer if you were to turn this back on in under 2 hours. 
+
+# HA Card
 
 Finally you create a card to control these functions and visualise it. 
 
