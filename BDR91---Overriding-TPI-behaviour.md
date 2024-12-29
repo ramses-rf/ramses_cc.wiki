@@ -131,4 +131,4 @@ One issue you may find is that the BDR91 thinks it has lost connection with the 
 ```
 
 ### References
-https://www.automatedhome.co.uk/vbulletin/showthread.php?6662-Override-BDR91-TPI-mode
+https://automatedhome.com/vbulletin/forum/general/heating-control/6674-override-bdr91-tpi-mode
