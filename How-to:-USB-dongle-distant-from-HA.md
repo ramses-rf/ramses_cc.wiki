@@ -1,4 +1,4 @@
-You use **ser2net** (this tool is not part of Hass OS).
+Use **ser2net** (this tool is not part of Hass OS).
 
 You install ser2net on both the system running HA, and the remote system with the USB dongle attached.
 
