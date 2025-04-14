@@ -11,11 +11,11 @@ If not `Off`, HA Climate entities may be taking an **`ACTION`** (verb):
 
 (all this is further complicated if your system can cool as well as heat)
 
-** everything else ** is a **`PRESET`** - the archetype being an `Away` mode.
+**_everything else_** is a **`PRESET`** - the archetype being an `Away` mode.
 
 For example, if your TCS (an evohome term, aka controller, system, house, location) is in:
  - evohome's **Away** mode, you can't change the setpoints of the zones, so that is `Auto` rather than `Heat`
  - evohome's **Eco/Boost** mode, you can change the zone setpoints, so that is `Heat` rather than `Auto`
  - evohome's **HeatingOff** mode, then it is `Off` for HA
 
-With the the exception of **HeatingOff**, all evohome modes will map to either `Auto` or `Heat` - you will need to look at the **`PRESET`** to know.
+With the exception of **HeatingOff**, all evohome modes will map to either `Auto` or `Heat` - you will need to look at the **`PRESET`** to know.
