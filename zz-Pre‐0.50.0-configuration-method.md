@@ -1,4 +1,4 @@
-# Configuration via `configuration.yaml` (archived)
+# Archived: Configuration via `configuration.yaml`
 
 Before release 0.41.x, ramses_cc had to be configured by editing the HomeAssistant **configuration.yaml** file.
 If you previously set up the integration via the **configuration.yaml**, current releases will try to transfer those settings to the current Config-Flow set-up.
