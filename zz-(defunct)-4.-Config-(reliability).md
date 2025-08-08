@@ -1,3 +1,5 @@
+This _archived_ page shows configuration in yaml, which is no longer supported.
+
 ## Improving Reliability
 To maximize the reliability of **ramses_rf**, the library used by **ramses_cc**, the following is strongly recommended:
 
