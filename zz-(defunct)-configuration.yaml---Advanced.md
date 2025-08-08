@@ -1,3 +1,5 @@
+This _archived_ page shows configuration in yaml, which is no longer supported.
+
 ## serial_port:
 If absolutely required, the serial port can be further configured as below.
 ```yaml
