@@ -1,3 +1,5 @@
+This _archived_ page shows configuration in yaml, which is no longer supported.
+
 ## Max Zones
 It can be the case that a bit is flipped in a payload and a `zone_idx` is created that will cause a 'phantom' zone to appear in the system. This is a payload error, and so the entire packet is also suspect & should be rejected.
 
