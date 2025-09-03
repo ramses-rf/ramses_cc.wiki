@@ -1,5 +1,6 @@
 ## Always have hot water
-Below is an automation that will turn on the dhw using boost to reheat the water when it drops below 46 degrees.
+
+Below is an automation that will turn on the DHW using Boost to reheat the hot water when it drops below 46 degrees.
 
 ```yaml
 id: '1642243052302'
@@ -25,7 +26,7 @@ mode: single
 
 This is an automation to reload the integration if a problem is detected (thanks @brucemiranda).
 
-NOTE: this work-around only apples for the config flow (>0.41.x - current) release of the RAMSES RF HA integration.
+NOTE: this work-around only applies to config flow (>0.41.x - current) releases of the RAMSES RF HA integration.
 
 ```yaml
 alias: Reload Ramses CC
