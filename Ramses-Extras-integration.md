@@ -6,6 +6,10 @@ This integration/framework is **built** as a basis for new features and I want t
 I started this project to get a better user experience. With a few clicks you can enable a feature, enable the devices it should work with and your card or automation will become available in your dashboard...no more entities that need to be created by hand or other steps that are needed. Even the commands for FAN's are included, so no more need to set them in Ramses RF config flow.
 It became quite a big project, just have a look if you're interested.
 
+Have fun, Willem ([wimpie70](https://github.com/wimpie70))
+
+---
+
 ## What you get
 
 - **HVAC Fan Card** – A Lovelace card for ventilation/heat-recovery units with airflow diagrams, controls, and parameter editing, add a 'bound' REM to your FAN in Ramses RF to get full control.
@@ -16,6 +20,8 @@ It became quite a big project, just have a look if you're interested.
 - **Framework** – Shared base classes and helpers to make adding new features easier.
 
 *More features planned—ideas and contributions welcome!*
+
+<img src="https://github.com/wimpie70/ramses_extras/blob/master/docs/hvac_fan_card_1.png" alt="HVAC Fan Card 1" width="30%"> <img src="https://github.com/wimpie70/ramses_extras/blob/master/docs/hvac_fan_card_2.png" alt="HVAC Fan Card 2" width="30%">
 
 ## Install
 
