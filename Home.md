@@ -7,7 +7,10 @@ This is a HA custom component that works with some Honeywell RF-based systems su
 
 HVAC systems from **Orcon**, **Nuaire**, **Vasco**, **ClimaRad** and **Itho Daalderop** are also known to use the RAMSES II protocol.
 
-It requires a serial-to-RF device, either a Honeywell HGI80 (rare, expensive), or a [USB dongle](https://indalo-tech.onlineweb.shop/) running [evofw3](https://github.com/ghoti57/evofw3) (more features, recommended).
+> ## Note:
+> Ramses RF can not interpret the new Honeywell Ramses-III (R3) messages used after a firmware upgrade since 2025 and (some) new devices.
+
+Ramses RF requires a serial-to-RF device, either a Honeywell HGI80 (rare, expensive), or a [USB dongle](https://indalo-tech.onlineweb.shop/) running [evofw3](https://github.com/ghoti57/evofw3) (more features, recommended).
 
 It uses the [ramses_rf](https://github.com/zxdavb/ramses_rf) client library to decode the RAMSES II (Room Apartment Manager System Engineering Specification) protocol used by these devices. Note that other systems, such as HVAC, also use this protocol, YMMV.
 
