@@ -13,12 +13,13 @@ HVAC systems from **Orcon**, **Nuaire**, **Vasco**, **ClimaRad** and **Itho Daal
 ## Hardware Gateway required
 The Ramses RF integration requires a serial-to-RF **gateway** device connect to a RAMSES control system. Options include:
 - a Honeywell HGI80 (rare, expensive)
-- a [USB dongle](https://github.com/IndaloTech/ramses_esp/wiki/Hardware) running [ramses_esp](https://github.com/IndaloTech/ramses_esp/wiki/Hardware) (more features, recommended)
-- [evofw3](https://github.com/ghoti57/evofw3) (predecessor)
+- a [USB dongle](https://github.com/IndaloTech/ramses_esp/wiki/Hardware) running
+  - [ramses_esp](https://github.com/IndaloTech/ramses_esp/wiki/Hardware) (more features, recommended) or
+  - [evofw3](https://github.com/ghoti57/evofw3) (predecessor)
 - Another product designed for this purpose
 - DIY solutions based on the ESP3S CPU
 
-This Wiki does not cover installing hardware, see [text](https://github.com/IndaloTech/ramses_esp/wiki) for more on that. Set up your gateway according to the manufacturer's instructions, then return here to use the hardware as a _bridge_ between the climate devices and Home Assistant.
+This Wiki does not cover installing and configuring hardware, see [the ramses_esp Wiki](https://github.com/IndaloTech/ramses_esp/wiki) for more on that. Set up your gateway according to the manufacturer's instructions, then return here to use the hardware as a _bridge_ between the climate devices and Home Assistant.
 
 Ramses RF uses the [ramses_rf](https://github.com/zxdavb/ramses_rf) client library to decode the RAMSES II (Room Apartment Manager System Engineering Specification) protocol used by these devices. Note that other systems, such as HVAC, also use this protocol but adapt it a bit so YMMV.
 
