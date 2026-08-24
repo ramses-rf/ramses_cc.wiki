@@ -20,7 +20,7 @@ Have fun, Willem ([wimpie70](https://github.com/wimpie70))
 - **Ramses Debugger** – Protocol debugger with packet log explorer, traffic analyser, and message viewer.
 - **Device Simulator** – Simulate RAMSES RF devices for testing (dedicated system/container only).
 - **Hello World** – Example/template for building new features.
-- **Default** – Shared entities, WebSocket commands, and helpers used by other features.
+- **Default** – Shared entities, WebSocket commands, and helpers used by other features. In the Default feature configuration, enable the FAN device(s) you want ramses_extras to control.
 - **Framework** – Shared base classes and helpers to make adding new features easier.
 
 *More features planned—ideas and contributions welcome!*
