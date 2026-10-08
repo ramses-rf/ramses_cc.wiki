@@ -2,6 +2,8 @@
 Add an extra MQTT or Zigbee bridge to the HGI Pool to improve RF Coverage.
 Since Ramses RF 0.59.0, the integration allows you to use multiple HGI bridges. Even a mix of USB-connected bridges such as the HGI80, and MQTT bridges like those running ramses_esp are possible. Add an extra MQTT or Zigbee bridge to the HGI Pool to improve RF Coverage.
 
+<img width="588" height="661" alt="cc06010-config-hgi-pool" src="https://github.com/user-attachments/assets/9f19700b-6da1-4ed9-b148-f72961742d13" />
+
 More to come
 
 ## Legacy 0.42.0 solution
