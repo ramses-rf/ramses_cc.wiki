@@ -1,9 +1,9 @@
 ## Introduction to HGI Pool
 
 Users with poor RF coverage can connect a 2nd HGI or other dongle (e.g. USB + MQTT, or two USB sticks + Zigbee) to improve reception.
-Since Ramses RF 0.60.4, the integration allows you to use multiple HGI bridges. Even a mix of USB-connected bridges such as the HGI80, and MQTT bridges like those running ramses_esp are possible. Add an extra MQTT or Zigbee bridge to the HGI Pool to improve RF Coverage.
+Since Ramses RF 0.60.5, the integration allows you to use multiple HGI bridges. Even a mix of USB-connected bridges such as the HGI80, and MQTT bridges like those running ramses_esp are possible. Add an extra MQTT or Zigbee bridge to the HGI Pool to improve RF Coverage.
 
-This new feature will:
+This feature will:
 
 * Deduplicate packets heard by both
 * Send commands via the strongest link for the target device
@@ -19,6 +19,10 @@ Thanks to the schema-driven approach, just:
 5. Done — the pool starts using it (hot-reload, no restart)
 
 <img width="588" height="661" alt="cc06010-config-hgi-pool" src="https://github.com/user-attachments/assets/9f19700b-6da1-4ed9-b148-f72961742d13" />
+
+**pool members** = uncheck to remove (removing the primary auto-promotes another)
+**discovery candidates** = check to accept
+**confirm-clear-last** guard switch
 
 ### Background
 Find details of the HGI Pool inner workings [here](https://github.com/ramses-rf/ramses_cc/issues/1119#issuecomment-5496295408).
